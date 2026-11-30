@@ -264,31 +264,6 @@ def build_fetchers(core) -> dict:
                     items.append(it)
         return fin(items, h)
 
-    # ---- DOAJ: journals that charge no APC ---------------------------------
-
-    def doaj(src):
-        """Directory of Open Access Journals: only journals with has_apc=false,
-        matched on theme. Each journal is reported once."""
-        h, items, seen = H(), [], set()
-        for term in (src.get("terms") or cfg.ACADEMIC_JOURNAL_TERMS):
-            query = (f'bibjson.apc.has_apc:false AND (bibjson.keywords:"{term}" '
-                     f'OR bibjson.title:"{term}")')
-            data = jget(h, "https://doaj.org/api/search/journals/" + quote(query, safe=""),
-                        params={"pageSize": src.get("page_size", 25)})
-            for r in (data or {}).get("results", []):
-                h["raw"] += 1
-                bj = r.get("bibjson") or {}
-                title = bj.get("title", "")
-                home = next((l.get("url") for l in bj.get("link", []) if l.get("type") == "homepage"), "")
-                if not title or not home or r.get("id") in seen:
-                    continue
-                seen.add(r.get("id"))
-                pub = (bj.get("publisher") or {}).get("name", "")
-                it = mk(src, f"{title} (journal, no APC)", home, extra=f"DOAJ journal, no APC · {pub}".strip(" ·"))
-                it["category"], it["apc"], it["location"] = "Academic", "no-fee", "Journal"
-                items.append(it)
-        return fin(items, h)
-
     # ---- LinkedIn: your own job-alert emails (no scraping) -----------------
 
     _LI_JOB = re.compile(r"linkedin\.com/(?:comm/)?jobs/view/(?:[^/?#]*?-)?(\d{6,})", re.I)
@@ -465,6 +440,6 @@ def build_fetchers(core) -> dict:
     return {
         "greenhouse": greenhouse, "lever": lever, "smartrecruiters": smartrecruiters,
         "workable": workable, "recruitee": recruitee, "workday": workday,
-        "worldbank": worldbank, "org_site": org_site, "doaj": doaj,
+        "worldbank": worldbank, "org_site": org_site,
         "linkedin_alerts": linkedin_alerts,
     }
