@@ -1,5 +1,7 @@
 """
-Configuration for the eLearning/EdTech Opportunity Scanner.
+Configuration for the Opportunity Scanner: consultancies (individual or firm),
+calls for experts / resource persons, grants and other funding, plus jobs.
+It deliberately does NOT collect research-paper, chapter or conference calls.
 
 Edit this file to change what it searches for, where it looks, and
 whether/how it emails you. Nothing here needs to be a Python expert
@@ -30,6 +32,11 @@ KEYWORDS = [
     "digital learning",
     "capacity building consultant",
     "edtech consultant",
+    "monitoring and evaluation",
+    "training of trainers",
+    "capacity development",
+    "learning and development",
+    "online course development",
 ]
 
 # Words that, if present, should EXCLUDE an otherwise-matching listing.
@@ -39,6 +46,10 @@ EXCLUDE_KEYWORDS = [
     "intern",       # whole-word match: also catches "internship", not "international"
     "internship",
     "asistente",    # Spanish-language postings
+    # research-paper / conference / publishing calls are not wanted
+    "call for papers", "call for chapters", "call for book chapters", "call for abstracts",
+    "special issue", "book chapter", "edited volume", "edited book", "manuscript submission",
+    "paper submission", "article processing charge",
 ]
 
 # ---------------------------------------------------------------------------
@@ -59,6 +70,28 @@ GRANT_KEYWORDS = [
     "call for proposals", "request for applications", "grant opportunity",
     "funding opportunity", "sub-grant", "subgrant", "seed grant",
     "grant application", "notice of funding", "rfa ",
+    # anything that gives money
+    "small grants", "mini-grant", "mini grant", "research grant", "innovation fund",
+    "challenge fund", "funding call", "call for applications", "call for concept notes",
+    "fellowship", "scholarship", "bursary", "stipend", "prize", "pitch competition",
+    "innovation challenge", "grand challenge", "startup competition", "accelerator programme",
+    "accelerator program", "seed funding", "equity-free", "catalytic funding", "matching grant",
+    "funding window", "funding programme", "funding program",
+]
+
+# Calls for experts, resource persons, rosters, facilitators, trainers,
+# evaluators, mentors, judges (paid engagements, individuals or firms).
+EXPERT_KEYWORDS = [
+    "call for experts", "call for expert", "calling for experts", "expert roster",
+    "roster of experts", "roster of consultants", "register of experts", "expert database",
+    "talent pool of consultants", "consultant roster", "consultants roster", "vendor roster",
+    "resource person", "resource persons", "resource speaker", "call for facilitators",
+    "call for trainers", "call for evaluators", "call for mentors", "call for judges",
+    "call for technical experts", "pre-qualification of consultants", "prequalification of consultants",
+    "pre-qualification of firms", "prequalification of firms", "supplier registration",
+    "individual consultants wanted", "seeking experts", "expert panel", "technical expert",
+    "subject matter expert", "subject-matter expert", "registration of interest",
+    "register your interest",
 ]
 
 CONSULTANCY_KEYWORDS = [
@@ -86,40 +119,16 @@ OPPORTUNITY_SIGNAL_EXTRA_KEYWORDS = [
 ]
 
 # ---------------------------------------------------------------------------
-# ACADEMIC: calls for papers / book chapters / special issues / journals
-# An item is academic when it has a topic from ACADEMIC_TOPICS AND a signal
-# from ACADEMIC_SIGNAL_KEYWORDS. Items whose page states a publication fee
-# (APC) are dropped; "no APC" ones are boosted; the rest are flagged
-# "APC unknown - verify" because most calls never say either way.
-# ---------------------------------------------------------------------------
-ACADEMIC_SIGNAL_KEYWORDS = [
-    "call for papers", "call for chapters", "call for book chapters",
-    "call for abstracts", "call for submissions", "call for contributions",
-    "special issue", "book chapter", "edited volume", "edited book",
-    "chapter proposal", "manuscript submission", "paper submission",
-]
-ACADEMIC_TOPICS = [
-    "open and distance learning", "open distance and e-learning", "odel",
-    "e-learning", "elearning", "educational technology", "education technology",
-    "learning technology", "technology-enhanced learning", "digital learning",
-    "digital education", "ai in education", "artificial intelligence in education",
-    "generative ai", "adaptive learning", "learning analytics", "instructional design",
-    "learning design", "mooc", "blended learning", "online learning",
-    "higher education", "digital equity", "global south", "sub-saharan",
-    "metacognition", "universal design for learning", "stem education",
-    "moodle", "learning management",
-]
-EXCLUDE_APC_FEES = True      # drop academic items whose page states an APC amount
-ACADEMIC_JOURNAL_TERMS = [   # DOAJ search: journals with NO APC on these themes
-    "e-learning", "educational technology", "distance education",
-    "open learning", "technology enhanced learning", "learning analytics",
-    "higher education", "instructional design", "online learning",
-]
-
-# ---------------------------------------------------------------------------
-# RELEVANT GRANTS: topic AND a funding signal (beyond GRANT_KEYWORDS above)
+# GRANTS / FUNDING: topic AND a funding signal (beyond GRANT_KEYWORDS above).
+# Topics are wide on purpose: Instracta (company) and Michael (individual
+# research) can both apply, so education / technology / AI / research /
+# youth / innovation funding is all in scope.
 # ---------------------------------------------------------------------------
 GRANT_TOPICS = [
+    "education", "training", "skills", "youth", "innovation", "technology", "digital",
+    "artificial intelligence", "research", "africa", "kenya", "capacity building",
+    "social enterprise", "startup", "entrepreneur", "learning", "inclusion",
+    "accessibility", "higher education", "workforce", "employability",
     "edtech", "education technology", "educational technology", "e-learning",
     "digital learning", "digital education", "ai in education",
     "artificial intelligence in education", "learning technology", "digital skills",
@@ -131,22 +140,24 @@ GRANT_EXTRA_SIGNALS = [
     "open call", "call for applications", "call for concept notes", "concept note",
     "funding call", "innovation challenge", "research grant", "grants for",
     "grant programme", "grant program", "fellowship", "research funding",
+    "applications are invited", "applications are open", "now accepting applications",
+    "apply for funding", "funding of up to", "grants of up to", "awards of up to",
 ]
 
-# Web queries for academic and grant opportunities ({year} = current year)
-ACADEMIC_WEB_QUERIES = [
-    "call for book chapters e-learning {year}",
-    "call for chapters artificial intelligence in education {year}",
-    "call for chapters open and distance learning Africa",
-    "call for papers special issue educational technology no APC",
-    "call for papers special issue AI in higher education {year}",
-    "diamond open access journal educational technology call for papers",
-    "call for papers learning analytics special issue {year}",
-    "Springer call for chapters education technology {year}",
-    "IGI Global call for chapters e-learning {year}",
-    "Web of Conferences call for papers education {year}",
+# Web queries ({year} = current year). No paper/conference queries by design.
+EXPERT_WEB_QUERIES = [
+    "call for experts e-learning {year}",
+    "call for experts digital learning Africa {year}",
+    "roster of consultants education technology {year}",
+    "expert roster call instructional design {year}",
+    "call for resource persons e-learning Kenya",
+    "resource persons needed capacity building training Kenya {year}",
+    "call for facilitators trainers digital skills Africa {year}",
+    "call for evaluators education programme {year}",
+    "register of experts consultants education UN agency {year}",
+    "prequalification of consultants e-learning {year}",
 ]
-TENDER_WEB_QUERIES = [   # open tenders / EOIs / RFPs (deadline-bound)
+TENDER_WEB_QUERIES = [   # open tenders / EOIs / RFPs (deadline-bound), individuals or firms
     "request for proposals e-learning development {year}",
     "expression of interest instructional design consultancy {year}",
     "terms of reference e-learning consultant {year}",
@@ -154,6 +165,13 @@ TENDER_WEB_QUERIES = [   # open tenders / EOIs / RFPs (deadline-bound)
     "call for proposals digital learning platform Africa {year}",
     "consultancy curriculum digitization e-learning Kenya {year}",
     "request for quotation online course development {year}",
+    "individual consultant digital learning {year}",
+    "firm or individual consultant education technology {year}",
+    "request for proposals training capacity building Kenya {year}",
+    "consultancy monitoring evaluation education Africa {year}",
+    "request for proposals AI in education {year}",
+    "expression of interest eLearning content development firm {year}",
+    "consultancy learning platform development UN {year}",
 ]
 WORLDBANK_TERMS = ["instructional design", "e-learning", "learning management system", "digital learning",
                    "online course", "education technology", "distance learning", "curriculum", "training platform",
@@ -165,6 +183,15 @@ GRANT_WEB_QUERIES = [
     "research grant educational technology Africa {year}",
     "edtech grant nonprofit Africa {year}",
     "fellowship open and distance learning {year}",
+    "grants for startups edtech Africa {year}",
+    "social enterprise grant Kenya {year}",
+    "innovation fund AI education Africa {year}",
+    "research grant early career Africa education {year}",
+    "small grants digital skills youth Kenya {year}",
+    "innovation challenge education technology {year}",
+    "pitch competition edtech startups Africa {year}",
+    "open call grant AI for good Africa {year}",
+    "fellowship learning design technology {year}",
 ]
 MAX_ITEMS_IN_EMAIL = 40  # top-scored items go in the email; the rest stay on the dashboard
 
@@ -204,6 +231,7 @@ URL_PATTERN_BLOCKLIST = [
     "/themes/",       # same
     "linkedin.com/in/",   # personal profile, not a job posting
     "linkedin.com/jobs/moodle-jobs",  # generic aggregator listing page
+    "wikicfp.com", "easychair.org", "call-for-papers", "conferenceindex.org",  # paper/conference calls: not wanted
     "indeed.com/q-", # generic Indeed search-results page, not one posting
     "jooble.org/jobs-",  # generic Jooble search-results page
 ]
@@ -229,7 +257,7 @@ REQUIRE_REMOTE_SIGNAL = False
 CHECK_DEADLINES_ON_DETAIL_PAGES = True
 # Never report these without a verified future deadline (sources marked "rolling": True are exempt).
 # Jobs may lack a deadline but are dropped if the page says closed or the posting is old.
-REQUIRE_DEADLINE_CATEGORIES = ["Consultancy", "Grant", "Academic"]
+REQUIRE_DEADLINE_CATEGORIES = ["Consultancy", "Grant"]  # Expert Calls (rosters) are often rolling: no deadline is allowed
 MAX_POST_AGE_DAYS = 75
 MAX_DETAIL_PAGE_CHECKS_PER_RUN = 150  # only NEW items are checked, so this is rarely hit
 
@@ -253,8 +281,8 @@ WEB_SEARCH_TOPICS = [
     "learning management system Moodle",
     "digital learning",
 ]
-WEB_SEARCH_CATEGORY_MODIFIERS = ["consultancy NGO", "vacancy NGO", "grant education"]
-MAX_WEB_SEARCH_QUERIES_PER_RUN = 14  # queries rotate daily so every combination gets covered
+WEB_SEARCH_CATEGORY_MODIFIERS = ["consultancy NGO", "call for experts", "grant education", "fellowship funding", "vacancy NGO"]
+MAX_WEB_SEARCH_QUERIES_PER_RUN = 24  # queries rotate daily so every combination gets covered
 MAX_RESULTS_PER_WEB_SEARCH_QUERY = 8
 
 # ---------------------------------------------------------------------------
@@ -380,28 +408,20 @@ SOURCES = [
     {"name": "Medair Tenders", "type": "org_site", "url": "https://medair.org/tenders/"},
     {"name": "NGO Tenders — ID consultants", "type": "org_site", "url": "https://ngotenders.net/instructional-design-consultants/"},
     {"name": "fundsforNGOs (grants)", "type": "org_site", "search_url": "https://www.fundsforngos.org/?s={q}",
-     "terms": ["edtech", "digital learning", "ai in education", "e-learning", "teacher training"], "max_queries": 5,
+     "terms": ["edtech", "digital learning", "ai in education", "e-learning", "teacher training",
+               "research grant", "innovation fund", "fellowship", "consultancy", "call for experts"],
+     "max_queries": 10, "category": "Grant", "topic_only": True},
+    # --- calls for experts / rosters / grants / other funding (no paper or conference calls) ---
+    {"name": "ReliefWeb site search (calls for experts)", "type": "org_site",
+     "search_url": "https://reliefweb.int/updates?search={q}&advanced-search=%28F10%29",
+     "terms": ["call for experts", "roster of consultants", "resource persons", "expression of interest consultants"],
+     "max_queries": 4, "require_signal": True, "category": "Expert Call"},
+    {"name": "Opportunity Desk (grants, fellowships)", "type": "org_site", "url": "https://opportunitydesk.org",
+     "wp_search": True, "category": "Grant", "topic_only": True},
+    {"name": "Opportunities for Africans (grants)", "type": "org_site", "url": "https://www.opportunitiesforafricans.com",
+     "wp_search": True, "category": "Grant", "topic_only": True},
+    {"name": "Devex Funding (innovation)", "type": "org_site", "url": "https://www.devex.com/funding/r?query=innovation", "render": True,
      "category": "Grant", "topic_only": True},
-    # --- academic: journals with no APC, conference/paper calls, book-chapter calls ---
-    {"name": "DOAJ — journals with no APC", "type": "doaj", "rolling": True},
-    {"name": "WikiCFP — calls for papers", "type": "org_site", "search_url": "http://www.wikicfp.com/cfp/servlet/tool.search?q={q}&year=f",
-     "terms": ["e-learning", "educational technology", "ai in education", "distance learning", "learning analytics",
-               "online learning", "technology enhanced learning", "digital education"],
-     "max_queries": 8, "category": "Academic", "link_contains": "event.showcfp", "link_exclude": ["copyright"]},
-    # EasyChair topic-scoped CFP lists (confirmed to exist): every link is a call
-    {"name": "EasyChair CFPs — e-learning", "type": "org_site", "url": "https://easychair.org/cfp/topic.cgi?tid=2014",
-     "category": "Academic", "link_contains": "/cfp/", "link_exclude": ["topic.cgi", "areas.cgi", "/cfp/index"]},
-    {"name": "EasyChair CFPs — education technology", "type": "org_site", "url": "https://www.easychair.org/cfp/topic.cgi?tid=60750",
-     "category": "Academic", "link_contains": "/cfp/", "link_exclude": ["topic.cgi", "areas.cgi", "/cfp/index"]},
-    {"name": "EasyChair CFPs — educational technologies", "type": "org_site", "url": "https://www.easychair.org/cfp/topic.cgi?tid=395887",
-     "category": "Academic", "link_contains": "/cfp/", "link_exclude": ["topic.cgi", "areas.cgi", "/cfp/index"]},
-    {"name": "Penn CFP list — education", "type": "org_site", "search_url": "https://call-for-papers.sas.upenn.edu/?s={q}",
-     "terms": ["e-learning", "educational technology", "AI in education", "online learning", "higher education"],
-     "max_queries": 5, "category": "Academic", "topic_only": True},
-    {"name": "Emerald — calls for books", "type": "org_site", "url": "https://emeraldgrouppublishing.com/calls-for-books",
-     "category": "Academic", "topic_only": True},
-    {"name": "IGI Global — calls for chapters", "type": "org_site", "url": "https://www.igi-global.com/publish/call-for-papers/",
-     "render": True, "category": "Academic", "topic_only": True},
     {"name": "BrighterMonday Kenya", "type": "org_site", "search_url": "https://www.brightermonday.co.ke/jobs?q={q}", "region": "Kenya/Africa"},
     {"name": "Corporate Staffing Kenya", "type": "org_site", "search_url": "https://www.corporatestaffing.co.ke/?s={q}", "region": "Kenya/Africa"},
     {"name": "KENET", "type": "org_site", "url": "https://www.kenet.or.ke", "wp_search": True, "region": "Kenya/Africa"},
@@ -433,9 +453,8 @@ SEEN_RETENTION_DAYS = 365  # forget dedup entries older than this
 # consultancies and grants above jobs, onsite-elsewhere roles pushed down.
 # ---------------------------------------------------------------------------
 HOME_REGION_KEYWORDS = ["kenya", "nairobi", "east africa", "africa", "sub-saharan"]
-CATEGORY_SCORE = {"Consultancy": 3, "Academic": 3, "Grant": 2, "Job": 1, "Uncertain": 0}
-LOCATION_NEUTRAL_CATEGORIES = ["Academic"]  # location is irrelevant for papers/journals
-APC_NO_FEE_SCORE = 3                        # explicit "no APC / free to publish"
+CATEGORY_SCORE = {"Consultancy": 3, "Expert Call": 3, "Grant": 3, "Job": 1, "Uncertain": 0}
+LOCATION_NEUTRAL_CATEGORIES = []
 REMOTE_SCORE = 3
 HOME_REGION_SCORE = 3
 ONSITE_ELSEWHERE_PENALTY = -2
@@ -444,10 +463,11 @@ PREFERRED_TERMS = {          # term -> points (each counted once)
     "instructional design": 1, "learning experience": 1,
     "digital learning": 1, "ai in education": 2, "e-learning": 1, "elearning": 1,
     "lead": 1, "senior": 1, "consultant": 1,
-    # research profile: target publishers and core themes
-    "springer": 2, "igi global": 2, "aect": 2, "web of conferences": 2,
-    "open and distance": 2, "odel": 2, "adaptive learning": 2, "global south": 2,
-    "sub-saharan": 1, "africa": 1, "special issue": 1, "call for chapters": 1,
+    # money / eligibility signals
+    "individual": 1, "firm or individual": 1, "research grant": 2, "fellowship": 1,
+    "roster": 1, "resource person": 1, "call for experts": 2,
+    "open and distance": 2, "odel": 2, "adaptive learning": 2, "global south": 1,
+    "sub-saharan": 1, "africa": 1,
 }
 TOP_PICK_MIN_SCORE = 6
 
@@ -457,7 +477,7 @@ TOP_PICK_MIN_SCORE = 6
 # ---------------------------------------------------------------------------
 ORG_SEARCH_TERMS = [
     "instructional design", "e-learning", "learning management system",
-    "moodle", "digital learning",
+    "moodle", "digital learning", "call for experts", "research grant",
 ]
 MAX_DYNAMIC_BOARDS = 60  # auto-discovered ATS boards kept under watch
 
@@ -476,7 +496,7 @@ WEB_SEARCH_SITE_TERMS = ["instructional design", "e-learning consultant", "moodl
 # Get a key at https://brave.com/search/api/ and add it as the BRAVE_API_KEY
 # repo secret. Without it the scanner falls back to DuckDuckGo.
 BRAVE_API_KEY_ENV = "BRAVE_API_KEY"
-BRAVE_MAX_QUERIES_PER_RUN = 45
+BRAVE_MAX_QUERIES_PER_RUN = 60
 
 # ---------------------------------------------------------------------------
 # OUTPUT
@@ -495,7 +515,7 @@ SMTP_USERNAME = "michaelouru2@gmail.com"
 SMTP_PASSWORD_ENV_VAR = "OPPORTUNITY_SCANNER_SMTP_PASSWORD"
 EMAIL_FROM = "michaelouru2@gmail.com"
 EMAIL_TO = "michaelouru2@gmail.com"
-EMAIL_SUBJECT = "New eLearning/EdTech opportunities found"
+EMAIL_SUBJECT = "New consultancies, expert calls and grants found"
 
 # ---------------------------------------------------------------------------
 # NETWORK

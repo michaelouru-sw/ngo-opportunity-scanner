@@ -64,11 +64,11 @@ CSV_FIELDS_V2 = [
     "location", "deadline", "extra",
 ]
 CSV_FIELDS = CSV_FIELDS_V2 + ["apc"]
-CATEGORY_ORDER = ["Consultancy", "Academic", "Grant", "Job", "Uncertain"]
+CATEGORY_ORDER = ["Consultancy", "Expert Call", "Grant", "Job", "Uncertain"]
 CATEGORY_HEADINGS = {
     "Consultancy": "CONSULTANCIES (individual or firm)",
-    "Academic": "ACADEMIC: calls for papers, chapters, journals",
-    "Grant": "GRANTS",
+    "Expert Call": "CALLS FOR EXPERTS / RESOURCE PERSONS / ROSTERS",
+    "Grant": "GRANTS, FELLOWSHIPS AND OTHER FUNDING",
     "Job": "JOBS",
     "Uncertain": "UNCERTAIN CATEGORY (please check manually)",
 }
@@ -115,48 +115,13 @@ JOB_RE = _compile(config.JOB_KEYWORDS)
 SIGNAL_RE = _compile(
     config.GRANT_KEYWORDS + config.CONSULTANCY_KEYWORDS
     + config.JOB_KEYWORDS + config.OPPORTUNITY_SIGNAL_EXTRA_KEYWORDS
-    + config.ACADEMIC_SIGNAL_KEYWORDS + config.GRANT_EXTRA_SIGNALS
+    + config.EXPERT_KEYWORDS + config.GRANT_EXTRA_SIGNALS
 )
 PREFERRED_RES = [(_compile([t]), pts) for t, pts in config.PREFERRED_TERMS.items()]
-ACADEMIC_RE = _compile(config.ACADEMIC_SIGNAL_KEYWORDS)
-ACAD_TOPIC_RE = _compile(config.ACADEMIC_TOPICS)
+EXPERT_RE = _compile(config.EXPERT_KEYWORDS)
 GRANT_TOPIC_RE = _compile(config.GRANT_TOPICS)
 GRANT_SIGNAL_RE = _compile(config.GRANT_KEYWORDS + config.GRANT_EXTRA_SIGNALS)
 
-# APC detection (best effort). "No fee" wins over "fee": hybrid pages often
-# say "no APC for the subscription route; OA option costs $X".
-APC_NO_FEE_RE = re.compile(
-    r"\bno(?!\s+(?:later|longer|more|less|earlier))\b[^.]{0,40}?"
-    r"\b(?:apcs?|article[- ]processing[- ]charges?|publication[- ]fees?|submission[- ]fees?|"
-    r"author[- ]fees?|publication[- ]charges?|fees?)\b"
-    r"|free of charge|free to (?:publish|authors?)|diamond open access|zero apc"
-    r"|without (?:any )?(?:apcs?|fees|charges)|(?:does|do) not charge|no cost to (?:the )?authors?",
-    re.I)
-_CUR = r"(?:[$€£]|usd|eur|gbp|chf)\s?\d"
-APC_FEE_RE = re.compile(
-    r"(?:\bapcs?\b|article[- ]processing[- ]charges?|publication[- ]fees?|open[- ]access[- ]fees?)[^.]{0,80}?" + _CUR
-    + r"|" + _CUR + r"[\d,.]*[^.]{0,60}?(?:\bapcs?\b|article[- ]processing[- ]charge|publication[- ]fee)",
-    re.I)
-
-
-def make_session() -> requests.Session:
-    session = requests.Session()
-    retry = Retry(
-        total=config.REQUEST_RETRIES, backoff_factor=0.8,
-        status_forcelist=(429, 500, 502, 503, 504), allowed_methods=None,
-    )
-    adapter = HTTPAdapter(max_retries=retry, pool_maxsize=config.MAX_WORKERS * 2)
-    session.mount("https://", adapter)
-    session.mount("http://", adapter)
-    session.headers["User-Agent"] = config.USER_AGENT
-    return session
-
-
-SESSION = make_session()
-
-
-# ---------------------------------------------------------------------------
-# Text helpers
 # ---------------------------------------------------------------------------
 
 def topic_matches(text: str) -> bool:
@@ -167,11 +132,11 @@ def topic_matches(text: str) -> bool:
     lowered = text.lower()
     if EXCLUDE_RE and EXCLUDE_RE.search(lowered):
         return False
-    return any(rx and rx.search(lowered) for rx in (KEYWORD_RE, ACAD_TOPIC_RE, GRANT_TOPIC_RE))
+    return any(rx and rx.search(lowered) for rx in (KEYWORD_RE, GRANT_TOPIC_RE))
 
 
 def matches_keywords(text: str) -> bool:
-    """Job keywords, OR academic topic + call signal, OR grant topic + funding signal."""
+    """Core keywords, OR an expert-call signal, OR grant/funding topic + funding signal."""
     if not text:
         return False
     lowered = text.lower()
@@ -179,21 +144,10 @@ def matches_keywords(text: str) -> bool:
         return False
     if KEYWORD_RE and KEYWORD_RE.search(lowered):
         return True
-    if ACAD_TOPIC_RE and ACADEMIC_RE and ACAD_TOPIC_RE.search(lowered) and ACADEMIC_RE.search(lowered):
+    if EXPERT_RE and EXPERT_RE.search(lowered):
         return True
     return bool(GRANT_TOPIC_RE and GRANT_SIGNAL_RE
                 and GRANT_TOPIC_RE.search(lowered) and GRANT_SIGNAL_RE.search(lowered))
-
-
-def detect_apc(text: str) -> str:
-    """'no-fee' (stated free), 'fee' (an APC amount is stated), or 'unknown'."""
-    if not text:
-        return "unknown"
-    if APC_NO_FEE_RE.search(text):
-        return "no-fee"
-    if APC_FEE_RE.search(text):
-        return "fee"
-    return "unknown"
 
 
 def has_remote_signal(text: str) -> bool:
@@ -216,8 +170,8 @@ def classify_opportunity(text: str) -> str:
     if not text:
         return "Uncertain"
     lowered = text.lower()
-    if ACADEMIC_RE and ACADEMIC_RE.search(lowered):
-        return "Academic"
+    if EXPERT_RE and EXPERT_RE.search(lowered):
+        return "Expert Call"
     if GRANT_SIGNAL_RE and GRANT_SIGNAL_RE.search(lowered):
         return "Grant"
     if CONSULT_RE and CONSULT_RE.search(lowered):
@@ -251,8 +205,6 @@ def score_item(item: dict) -> int:
         s += config.HOME_REGION_SCORE
     else:
         s += config.ONSITE_ELSEWHERE_PENALTY
-    if item.get("apc") == "no-fee":
-        s += config.APC_NO_FEE_SCORE
     for rx, pts in PREFERRED_RES:
         if rx and rx.search(text):
             s += pts
@@ -399,7 +351,7 @@ def fetch_detail(url: str, want_apc: bool = False):
     soup = BeautifulSoup(resp.text, "html.parser")
     text = soup.get_text(" ", strip=True)
     deadline = find_deadline_structured(soup) or find_deadline_in_text(text)
-    apc = detect_apc(text[:300000]) if want_apc else ""
+    apc = ""
     state = "ok"
     if CLOSED_RE.search(text[:6000]):
         state = "closed"
@@ -532,8 +484,8 @@ def _web_queries():
         for term in getattr(config, "WEB_SEARCH_SITE_TERMS", []):
             combos.append((f'{site} "{term}"', "ATS site"))
     year = str(_today_utc().year)
-    for q in getattr(config, "ACADEMIC_WEB_QUERIES", []):
-        combos.append((q.format(year=year), "Academic"))
+    for q in getattr(config, "EXPERT_WEB_QUERIES", []):
+        combos.append((q.format(year=year), "Expert call"))
     for q in getattr(config, "TENDER_WEB_QUERIES", []):
         combos.append((q.format(year=year), "Tender"))
     for q in getattr(config, "GRANT_WEB_QUERIES", []):
@@ -752,6 +704,9 @@ def prune_log() -> int:
     keep, gone = [], []
     with open(LOG_CSV_PATH, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
+    before = len(rows)
+    rows = [r for r in rows if (r.get("category") or "") != "Academic"]  # paper/conference calls are no longer collected
+    dropped = before - len(rows)
     for r in rows:
         dl = (r.get("deadline") or "").strip()
         try:
@@ -768,17 +723,17 @@ def prune_log() -> int:
         stale = not d and (looks_stale(r.get("title", ""))
                            or age > MAX_POST_AGE_DAYS
                            or (r.get("category") in getattr(config, "REQUIRE_DEADLINE_CATEGORIES", [])
-                               and "DOAJ" not in (r.get("extra") or "")
                                and "linkedin.com" not in (r.get("url") or "")))
         (gone if (d and d < today) or junk or stale else keep).append(r)
-    if gone:
-        arch = LOG_CSV_PATH.with_name("opportunities_archive.csv")
-        new = not arch.exists()
-        with open(arch, "a", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=CSV_FIELDS, extrasaction="ignore")
-            if new:
-                w.writeheader()
-            w.writerows(gone)
+    if gone or dropped:
+        if gone:
+            arch = LOG_CSV_PATH.with_name("opportunities_archive.csv")
+            new = not arch.exists()
+            with open(arch, "a", newline="", encoding="utf-8") as f:
+                w = csv.DictWriter(f, fieldnames=CSV_FIELDS, extrasaction="ignore")
+                if new:
+                    w.writeheader()
+                w.writerows(gone)
         with open(LOG_CSV_PATH, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=CSV_FIELDS, extrasaction="ignore")
             w.writeheader()
@@ -818,10 +773,8 @@ def update_health(state: dict, name: str, health: dict, expect_matches: bool = T
 # ---------------------------------------------------------------------------
 
 def _line_detail(it: dict) -> str:
-    bits = [] if it.get("category") == "Academic" else [it["location"]]  # location is moot for papers
+    bits = [it["location"]]
     bits.append(f"deadline {it['deadline'].isoformat()}" if it.get("deadline") else "deadline unknown")
-    if it.get("category") == "Academic":
-        bits.append({"no-fee": "no APC (stated)", "fee": "APC charged"}.get(it.get("apc"), "APC unknown, verify"))
     if it.get("extra"):
         bits.append(it["extra"])
     return " | ".join(bits)
@@ -950,7 +903,7 @@ def main() -> int:
         new.append(it)
 
     def wants_apc(i):
-        return i["category"] == "Academic" and not i.get("apc")
+        return False  # APC checks removed: paper calls are no longer collected
 
     need_detail = [i for i in new if (not i.get("deadline") or wants_apc(i)) and "linkedin.com" not in i["url"]] \
         if config.CHECK_DEADLINES_ON_DETAIL_PAGES else []  # LinkedIn pages sit behind a login wall
@@ -967,7 +920,7 @@ def main() -> int:
     checked = {id(i) for i in need_detail}
     unchecked_needed = [] if not config.CHECK_DEADLINES_ON_DETAIL_PAGES else [i for i in new if (not i.get("deadline") or wants_apc(i))
                         and "linkedin.com" not in i["url"] and id(i) not in checked]
-    today, final, expired, apc_dropped, no_dl = _today_utc(), [], 0, 0, 0
+    today, final, expired, no_dl = _today_utc(), [], 0, 0
     deferred = {id(i) for i in unchecked_needed} | {id(i) for i in new if i.get("_detail") == "error"}
     for it in new:
         keys = it.pop("_keys")
@@ -982,20 +935,15 @@ def main() -> int:
             else:
                 no_dl += 1
             continue
-        if it["category"] == "Academic":
-            it["apc"] = it.get("apc") or "unknown"
-            if it["apc"] == "fee" and config.EXCLUDE_APC_FEES:
-                apc_dropped += 1
-                continue
-        elif config.REQUIRE_REMOTE_SIGNAL and it["location"] != "Remote":
+        if config.REQUIRE_REMOTE_SIGNAL and it["location"] != "Remote":
             continue
         it["score"] = score_item(it)
         it["found_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
         final.append(it)
     final.sort(key=lambda i: (-i["score"], CATEGORY_ORDER.index(i["category"])))
 
-    log.info("%d candidate(s) -> %d new, %d expired, %d closed/stale/no-deadline, %d dropped for APC fees, %d to report (%.1fs); %d auto-discovered board(s) tracked",
-             len(candidates), len(new), expired, no_dl, apc_dropped, len(final), time.time() - t0, len(state["boards"]))
+    log.info("%d candidate(s) -> %d new, %d expired, %d closed/stale/no-deadline, %d to report (%.1fs); %d auto-discovered board(s) tracked",
+             len(candidates), len(new), expired, no_dl, len(final), time.time() - t0, len(state["boards"]))
 
     if final:
         print("\n" + build_digest(final, []))

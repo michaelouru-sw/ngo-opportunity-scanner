@@ -269,17 +269,22 @@ same URL twice, but if a site changes a job's URL slightly, it may look
 - Organisation URLs in `config.SOURCES` are seeds. Check the first run's source-health lines
   and fix or remove any that fail.
 
-## Academic opportunities and relevant grants
+## What it looks for now
 
-- **Academic** category: calls for papers, book chapters, special issues, conference CFPs and
-  journals, matched on your research themes (`ACADEMIC_TOPICS`) plus a call signal.
-- **No-APC rule:** each academic page is checked for publication fees. A stated APC amount
-  drops the item (`EXCLUDE_APC_FEES`); "no fees / diamond open access" earns a score boost;
-  otherwise it is flagged "APC unknown, verify". This is text matching, not a guarantee.
-- **DOAJ source** lists open-access journals with no APC on your themes.
-- **Grants** now also match on topic + funding signal (`GRANT_TOPICS`), not just job keywords.
-- Dashboard: Academic filter and a "confirmed no-APC only" switch.
-- The CSV gains an `apc` column; existing rows migrate on the next run.
+Categories: **Consultancy**, **Expert Call**, **Grant**, **Job**.
+
+- **Consultancy:** RFPs, ToRs and EOIs open to individuals or firms (Instracta or you).
+- **Expert Call:** calls for experts, resource persons, rosters, facilitators, trainers,
+  evaluators, mentors and judges (`EXPERT_KEYWORDS`). Rosters are often rolling, so a missing
+  deadline is allowed for this category.
+- **Grant:** grants, fellowships, prizes, challenges, innovation funds and seed funding,
+  for the company or for individual research (`GRANT_KEYWORDS`, `GRANT_TOPICS`).
+- **Not collected:** research-paper, book-chapter, journal and academic-conference calls.
+  They are excluded by `EXCLUDE_KEYWORDS`, the domain blocklist, and old paper rows are
+  removed from the log on the next run. The APC check and the DOAJ/WikiCFP/EasyChair sources are gone.
+- New sources: ReliefWeb calls for experts, Opportunity Desk, Opportunities for Africans,
+  Devex Funding (innovation), and a wider fundsforNGOs search. Seed URLs are unverified: check
+  source health after the first run.
 
 ## LinkedIn
 
@@ -292,7 +297,7 @@ turn on "Job alert" with email notifications, for example "instructional designe
 ## Deadline integrity & wider coverage
 
 - **Hard rule:** nothing with a deadline before the run date is ever reported; expired rows are moved from the live log to `opportunities_archive.csv`, and the dashboard hides any row whose deadline has passed.
-- Consultancies, grants and calls for papers must have a verified **future** deadline (journals directories and LinkedIn alerts are exempt). Pages saying "closed/expired/awarded", old posting dates, or only past years (e.g. "CFP 2023") are dropped.
+- Consultancies and grants must have a verified **future** deadline (journals directories and LinkedIn alerts are exempt). Pages saying "closed/expired/awarded", old posting dates, or only past years (e.g. "CFP 2023") are dropped.
 - Items that couldn't be checked yet (network error / detail budget) are retried next run instead of being lost.
 - **World Bank:** only open notices (EOI, RFP, invitations) with a future submission deadline; awards, cancelled and closed notices are skipped; 12 search terms × 2 pages.
 - **Wider:** tender/RFP/EOI web queries, more site-targeted queries (UNGM, Devex, Impactpool, ReliefWeb), paginated ReliefWeb search, WikiCFP real event links, plus UN Careers, AfDB, Kenya PPIP, UNICEF procurement, Save the Children, IRC, Mercy Corps, Amref, GIZ, Devex Funding. New seeds are unverified from the build sandbox; check source health after the first run.
