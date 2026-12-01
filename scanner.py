@@ -122,6 +122,25 @@ EXPERT_RE = _compile(config.EXPERT_KEYWORDS)
 GRANT_TOPIC_RE = _compile(config.GRANT_TOPICS)
 GRANT_SIGNAL_RE = _compile(config.GRANT_KEYWORDS + config.GRANT_EXTRA_SIGNALS)
 
+
+def make_session() -> requests.Session:
+    session = requests.Session()
+    retry = Retry(
+        total=config.REQUEST_RETRIES, backoff_factor=0.8,
+        status_forcelist=(429, 500, 502, 503, 504), allowed_methods=None,
+    )
+    adapter = HTTPAdapter(max_retries=retry, pool_maxsize=config.MAX_WORKERS * 2)
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
+    session.headers["User-Agent"] = config.USER_AGENT
+    return session
+
+
+SESSION = make_session()
+
+
+# ---------------------------------------------------------------------------
+# Text helpers
 # ---------------------------------------------------------------------------
 
 def topic_matches(text: str) -> bool:
