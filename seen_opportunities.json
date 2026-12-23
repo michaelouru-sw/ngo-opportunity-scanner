@@ -19,15 +19,15 @@
  },
  "health": {
   "APHRC": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "AfDB Procurement": {
    "last_ok": null,
-   "zero_runs": 48
+   "zero_runs": 49
   },
   "Amref Health Africa Careers": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board greenhouse:goodworker": {
@@ -35,23 +35,23 @@
    "zero_runs": 5
   },
   "Board greenhouse:newglobesandbox": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board lever:corebts": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board lever:jobgether": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board lever:kpaonline": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board lever:lingarogroup": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board lever:spotify": {
@@ -59,23 +59,23 @@
    "zero_runs": 5
   },
   "Board lever:telesat": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board recruitee:infoprolearning": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board smartrecruiters:amrefhealthafrica4": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board smartrecruiters:necsws": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board workday:commonpointqueens/cpq": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Board workday:digikey/Digi-Key": {
@@ -84,11 +84,11 @@
   },
   "Board workday:ensemblehp/EnsembleHealthPartnersCareers": {
    "last_ok": null,
-   "zero_runs": 2
+   "zero_runs": 3
   },
   "Board workday:fau/FAU": {
    "last_ok": null,
-   "zero_runs": 2
+   "zero_runs": 3
   },
   "Board workday:firstam/firstamericancareers": {
    "last_ok": "2026-12-04",
@@ -96,7 +96,7 @@
   },
   "Board workday:kcura/External_Career_Site": {
    "last_ok": null,
-   "zero_runs": 2
+   "zero_runs": 3
   },
   "Board workday:kla/Search": {
    "last_ok": "2026-11-15",
@@ -104,7 +104,7 @@
   },
   "Board workday:lennar/Lennar_Jobs": {
    "last_ok": "2026-12-22",
-   "zero_runs": 0
+   "zero_runs": 1
   },
   "Board workday:osv-chegg/Internships": {
    "last_ok": null,
@@ -112,22 +112,22 @@
   },
   "Board workday:talenenergy/TalenCareers": {
    "last_ok": null,
-   "zero_runs": 2
+   "zero_runs": 3
   },
   "Board workday:theirc/External_Careers": {
    "last_ok": null,
-   "zero_runs": 2
+   "zero_runs": 3
   },
   "Board workday:wpi/WPI_External_Career_Site": {
    "last_ok": "2026-11-19",
    "zero_runs": 5
   },
   "BrighterMonday Kenya": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Corporate Staffing Kenya": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "DOAJ \u2014 journals with no APC": {
@@ -136,27 +136,27 @@
   },
   "DevelopmentAid \u2014 Grants": {
    "last_ok": null,
-   "zero_runs": 49
+   "zero_runs": 50
   },
   "DevelopmentAid \u2014 Jobs": {
    "last_ok": null,
-   "zero_runs": 49
+   "zero_runs": 50
   },
   "DevelopmentAid \u2014 Tenders (consultancies)": {
    "last_ok": null,
-   "zero_runs": 49
+   "zero_runs": 50
   },
   "Devex Funding (grants)": {
    "last_ok": null,
-   "zero_runs": 48
+   "zero_runs": 49
   },
   "Devex Funding (innovation)": {
    "last_ok": null,
-   "zero_runs": 20
+   "zero_runs": 21
   },
   "Devex Jobs \u2014 Instructional Design": {
    "last_ok": null,
-   "zero_runs": 49
+   "zero_runs": 50
   },
   "EasyChair CFPs \u2014 e-learning": {
    "last_ok": null,
@@ -175,11 +175,11 @@
    "zero_runs": 29
   },
   "FAO Jobs": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "GIZ Jobs": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "IGI Global \u2014 calls for chapters": {
@@ -187,55 +187,55 @@
    "zero_runs": 0
   },
   "ILO Jobs": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "IRC Careers": {
    "last_ok": null,
-   "zero_runs": 48
+   "zero_runs": 49
   },
   "Idealist \u2014 Instructional Design (remote)": {
    "last_ok": "2026-12-19",
-   "zero_runs": 3
+   "zero_runs": 4
   },
   "Impactpool": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "KENET": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Kenya Public Tenders (PPIP)": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "LinkedIn job alerts (email)": {
    "last_ok": "2026-11-13",
-   "zero_runs": 37
+   "zero_runs": 38
   },
   "Medair Tenders": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Mercy Corps Careers": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "NGO Tenders \u2014 ID consultants": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Open web search": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Opportunities for Africans (grants)": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Opportunity Desk (grants, fellowships)": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Penn CFP list \u2014 education": {
@@ -244,66 +244,66 @@
   },
   "ReliefWeb Jobs (global)": {
    "last_ok": null,
-   "zero_runs": 49
+   "zero_runs": 50
   },
   "ReliefWeb site search (calls for experts)": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "ReliefWeb site search (jobs)": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "ReliefWeb site search (training/other)": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "Save the Children Jobs": {
    "last_ok": null,
-   "zero_runs": 48
+   "zero_runs": 49
   },
   "UN Careers": {
    "last_ok": null,
-   "zero_runs": 48
+   "zero_runs": 49
   },
   "UNDP Jobs": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "UNESCO Careers": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "UNGM Notices": {
    "last_ok": null,
-   "zero_runs": 49
+   "zero_runs": 50
   },
   "UNICEF Jobs": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "UNICEF Supply & Procurement Notices": {
    "last_ok": null,
-   "zero_runs": 48
+   "zero_runs": 49
   },
   "UNITAR Vacancies": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "UNjobs \u2014 E-learning": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "UNjobs \u2014 Instructional Design": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "UNjobs \u2014 Learning Management Systems": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "WHO Careers": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "WikiCFP \u2014 calls for papers": {
@@ -315,12 +315,12 @@
    "zero_runs": 0
   },
   "World Bank Procurement (open consulting notices)": {
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "zero_runs": 0
   },
   "fundsforNGOs (grants)": {
    "last_ok": null,
-   "zero_runs": 49
+   "zero_runs": 50
   }
  },
  "seen": {
@@ -330,6 +330,7 @@
   "t:africanstudies.org|elearning africa 2025 call for": "2026-12-15",
   "t:africapreneurs.com|african pitch competitions 2026 funding": "2026-12-01",
   "t:africapreneurs.com|grants for african startups in": "2026-12-01",
+  "t:africatechfestival.com|startup world cup pitch competition": "2026-12-23",
   "t:afro.who.int|who africa call for applications": "2026-12-22",
   "t:apply.e-learningfund.com|e learning fund grants scholarships": "2026-12-02",
   "t:applynow.co.zw|african development bank afdb is": "2026-12-05",
@@ -351,6 +352,7 @@
   "t:careers.unesco.org|hr policy consultant roster": "2026-12-20",
   "t:careers.who.int|roster call for experts toxicology": "2026-12-15",
   "t:careers.who.int|roster of consultants health financing": "2026-12-01",
+  "t:careersandopportunities.com|the youth agenda opens grants": "2026-12-23",
   "t:commonpointqueens.wd12.myworkdayjobs.com|specialist instructional design": "2026-12-21",
   "t:communities.aisnet.org|online ais software innovation challenge": "2026-12-19",
   "t:conferences.upcea.edu|call for proposals 2026 upcea": "2026-12-02",
@@ -372,6 +374,7 @@
   "t:dutpartnership.eu|call for experts 2026 become": "2026-12-13",
   "t:ec.linkedin.com|e learning consultant linkedin ecuador": "2026-11-26",
   "t:edtech.com|instructional design consultant at kiddom": "2026-11-27",
+  "t:edtech.com|instructional designer on call future": "2026-12-23",
   "t:edtech.com|program officer instructional design multimedia": "2026-11-11",
   "t:eg.linkedin.com|e learning consultant": "2026-11-26",
   "t:eithealth.eu|call for experts eit health": "2026-12-02",
@@ -391,6 +394,7 @@
   "t:globalopportunitydesk.com|digital learning officer vacancy 2026": "2026-11-11",
   "t:globaltenders.com|moodle learning management system lms": "2026-11-10",
   "t:glojobs.org|senior consultant digital learning and": "2026-11-21",
+  "t:grantintelafrica.com|grants for organisations in kenya": "2026-12-23",
   "t:grants.com|best grants for innovation in": "2026-12-01",
   "t:grantsights.com|grants for digital literacy programs": "2026-12-19",
   "t:grantstation.com|grants for kenya": "2026-12-01",
@@ -442,6 +446,7 @@
   "t:jobs.lever.co|dtp e learning project manager": "2026-11-19",
   "t:jobs.lever.co|e learning designer": "2026-12-16",
   "t:jobs.lever.co|freelancer program specialist and subject": "2026-12-22",
+  "t:jobs.lever.co|global c i lead digital": "2026-12-23",
   "t:jobs.lever.co|health curriculum developer": "2026-12-22",
   "t:jobs.lever.co|home health subject matter expert": "2026-12-01",
   "t:jobs.lever.co|instructional design consultant": "2026-11-19",
@@ -451,12 +456,14 @@
   "t:jobs.lever.co|instructional designer content developer": "2026-12-16",
   "t:jobs.lever.co|instructional designer elearning developer": "2026-12-04",
   "t:jobs.lever.co|instructional designer osint training trm": "2026-12-21",
+  "t:jobs.lever.co|lead customer e learning developer": "2026-12-23",
   "t:jobs.lever.co|learning and development content associate": "2026-12-18",
   "t:jobs.lever.co|learning designer": "2026-12-15",
   "t:jobs.lever.co|learning management systems technical operations": "2026-12-04",
   "t:jobs.lever.co|mdm subject matter expert": "2026-12-01",
   "t:jobs.lever.co|pre settlement subject matter expert": "2026-12-16",
   "t:jobs.lever.co|salesforce subject matter expert i": "2026-12-01",
+  "t:jobs.lever.co|sap sf lms functional consultant": "2026-12-23",
   "t:jobs.lever.co|senior digital learning experience designer": "2026-11-19",
   "t:jobs.lever.co|senior healthcare pricing subject matter": "2026-12-04",
   "t:jobs.lever.co|senior learning technologist": "2026-12-19",
@@ -476,6 +483,7 @@
   "t:jobs.unicef.org|engagement uptake and capacity building": "2026-11-16",
   "t:jobs.unicef.org|senior consultant digital learning and": "2026-11-12",
   "t:jobtoday.com|instructional design and technology jobs": "2026-12-06",
+  "t:jsu.edu|subject matter experts and instructional": "2026-12-23",
   "t:k12.com|2026 k12 innovation challenge winners": "2026-12-06",
   "t:ke.linkedin.com|eyelliance hiring curriculum design e": "2026-11-26",
   "t:kism.or.ke|pdfkenya school of government call": "2026-12-04",
@@ -483,6 +491,7 @@
   "t:kla.wd1.myworkdayjobs.com|instructional designer xr content development": "2026-11-13",
   "t:learningbox.online|summary of subsidies and grants": "2026-11-11",
   "t:learninglight.com|elearning consultancy expert digital learning": "2026-12-06",
+  "t:lftechnology.com|explore tech fellowship leapfrog technology": "2026-12-23",
   "t:linkedin.com|call for experts are you": "2026-12-06",
   "t:linkedin.com|e learning consultant at osaic": "2026-11-26",
   "t:linkedin.com|instructional design consultant jobs in": "2026-12-02",
@@ -497,9 +506,11 @@
   "t:newspace.spaceinafrica.com|newspace africa startup pitch competition": "2026-12-01",
   "t:ngobase.org|call for proposals for elearning": "2026-11-27",
   "t:ngojobsinafrica.com|monitoring and evaluation ngo jobs": "2026-12-05",
+  "t:ngos.ke|grants for cbos in kenya": "2026-12-23",
   "t:nsf.gov|nsf and aacc announce 2026": "2026-12-01",
   "t:nsf.gov|nsf graduate research fellowship program": "2026-12-06",
   "t:nten.org|digital inclusion fellowship nten": "2026-12-02",
+  "t:ntu.edu.sg|ai in education innovation challenge": "2026-12-23",
   "t:nucamp.co|how to pay for tech": "2026-12-01",
   "t:openopportunities.org|instructional design consultant at who": "2026-11-16",
   "t:opportunitiesforafricans.com|2027 commonwealth youth awards for": "2026-12-15",
@@ -509,6 +520,7 @@
   "t:opportunitiesforafricans.com|bayer foundation women empowerment award": "2026-12-04",
   "t:opportunitiesforafricans.com|code for africa cfa african": "2026-12-01",
   "t:opportunitiesforafricans.com|commonwealth distance learning master s": "2026-12-01",
+  "t:opportunitiesforafricans.com|digital opportunity trust mastercard foundation": "2026-12-23",
   "t:opportunitiesforafricans.com|idice digital and creative skills": "2026-12-05",
   "t:opportunitiesforafricans.com|irex university administration support program": "2026-12-01",
   "t:opportunitiesforafricans.com|kenya 1 083": "2026-12-01",
@@ -518,6 +530,7 @@
   "t:opportunitiesforafricans.com|south africa 2 247": "2026-12-01",
   "t:opportunitiesforafricans.com|svri kering foundation early career": "2026-12-04",
   "t:opportunitiesforafricans.com|taiwanicdf s international higher education": "2026-12-02",
+  "t:opportunitiesforafricans.com|the 2027 unesco prize for": "2026-12-23",
   "t:opportunitiesforafricans.com|the 4th rebecca h rhodes": "2026-12-04",
   "t:opportunitiesforafricans.com|the acumen green rise africa": "2026-12-11",
   "t:opportunitiesforafricans.com|the africa centre for energy": "2026-12-22",
@@ -555,6 +568,7 @@
   "t:opportunitiesforafricans.com|the openai foundation fellowship 2027": "2026-12-07",
   "t:opportunitiesforafricans.com|the qualcomm make in africa": "2026-12-04",
   "t:opportunitiesforafricans.com|the s m city next": "2026-12-05",
+  "t:opportunitiesforafricans.com|the sasol women in mining": "2026-12-23",
   "t:opportunitiesforafricans.com|the smart africa markets for": "2026-12-01",
   "t:opportunitiesforafricans.com|the south african reserve bank": "2026-12-01",
   "t:opportunitiesforafricans.com|the techleaders critical emerging technologies": "2026-12-11",
@@ -636,6 +650,7 @@
   "t:opportunitydesk.org|world bank group africa education": "2026-12-01",
   "t:opportunityforafrica.org|gsma innovation fund for ai": "2026-12-18",
   "t:oyaop.com|young leaders in research grant": "2026-12-01",
+  "t:pep-net.org|call for applications africa fellows": "2026-12-23",
   "t:poorvucenter.yale.edu|teaching fellowships and funding poorvu": "2026-12-19",
   "t:profellow.com|top technology policy fellowships in": "2026-12-01",
   "t:progresslearning.com|how to find technology grants": "2026-12-02",
@@ -648,6 +663,7 @@
   "t:reliefweb.int|call for cvs immigration and": "2026-12-04",
   "t:reliefweb.int|call for proposal enterprise innovation": "2026-12-16",
   "t:reliefweb.int|cambodia based sectoral and technical": "2026-12-02",
+  "t:reliefweb.int|climate resilience technical expert": "2026-12-23",
   "t:reliefweb.int|consultancy monitoring and evaluation jobs": "2026-12-01",
   "t:reliefweb.int|cps professional in capacity development": "2026-12-17",
   "t:reliefweb.int|global platform digital learning specialist": "2026-11-26",
@@ -687,6 +703,7 @@
   "t:unjobs.org|call for cvs immigration and": "2026-12-01",
   "t:unjobs.org|capacity development platform consultant phnom": "2026-12-16",
   "t:unjobs.org|consultancy instructional designer for agrometeorology": "2026-12-02",
+  "t:unjobs.org|consultancy needed technology for development": "2026-12-23",
   "t:unjobs.org|consultant learning designer and developer": "2026-12-13",
   "t:unjobs.org|k26384 capacity development specialist nairobi": "2026-12-11",
   "t:unjobs.org|national consultant technical support expert": "2026-11-22",
@@ -1663,6 +1680,7 @@
   "u:https://africanstudies.org/opportunities/elearning-africa-2025-call-for-proposals-is-now-open/": "2026-12-15",
   "u:https://africapreneurs.com/african-pitch-competitions-2026-funding-for-startups/": "2026-12-01",
   "u:https://africapreneurs.com/grants-for-african-startups-in-2026-secure-funding/": "2026-12-01",
+  "u:https://africatechfestival.com/startup-world-cup-pitch-competition/": "2026-12-23",
   "u:https://apply.e-learningfund.com/": "2026-12-02",
   "u:https://applynow.co.zw/2026/12/04/afdb/": "2026-12-05",
   "u:https://arua.org/early-career-research-fellowships/": "2026-12-06",
@@ -1677,6 +1695,7 @@
   "u:https://careers.unesco.org/job/Paris-HR-Policy-Consultant-Roster/1373104257/": "2026-12-20",
   "u:https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604941&tz=GMT%2B00%3A00&tzname=UTC": "2026-12-01",
   "u:https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605531&tz=GMT%2B00%3A00&tzname=UTC": "2026-12-15",
+  "u:https://careersandopportunities.com/2026/12/17/the-youth-agenda/": "2026-12-23",
   "u:https://christytuckerlearning.com/professional-organizations-for-instructional-designers/": "2026-11-03",
   "u:https://clarityconsultants.com/what-we-do/elearning-development/": "2026-11-03",
   "u:https://clarityconsultants.com/what-we-do/instructional-design/": "2026-11-03",
@@ -1719,6 +1738,7 @@
   "u:https://globalopportunitydesk.com/digital-learning-officer-vacancy-2026/": "2026-11-11",
   "u:https://glojobs.org/job/unicef_596952": "2026-11-21",
   "u:https://grantedai.com/grants/open-call-for-proposals-ai-in-education-atlassian-foundation-631bb8f5": "2026-11-05",
+  "u:https://grantintelafrica.com/grants/in/kenya": "2026-12-23",
   "u:https://grants.com/best-grants-for-innovation-in-education-technology-complete-2026-guide-to-top-funding-opportunities/": "2026-12-01",
   "u:https://grantsights.com/blog/grants-for-digital-literacy-programs": "2026-12-19",
   "u:https://grantstation.com/find-grants/kenya": "2026-12-01",
@@ -1758,6 +1778,7 @@
   "u:https://jobs.lever.co/jobgether/1a079307-34f3-4c81-9b46-600c29a1b962": "2026-12-16",
   "u:https://jobs.lever.co/jobgether/1bc78f66-aa14-4363-8870-a6b640360a6f": "2026-12-16",
   "u:https://jobs.lever.co/jobgether/206814d2-b081-4df8-9a43-b1c0dc084fe4": "2026-12-22",
+  "u:https://jobs.lever.co/jobgether/28a6344b-2ee6-4d50-82ab-27f5d5a60e55": "2026-12-23",
   "u:https://jobs.lever.co/jobgether/2bd693ea-a9b6-4515-b126-ae86ee57ce0b": "2026-11-19",
   "u:https://jobs.lever.co/jobgether/35dd6497-6e32-43f4-b520-780e2083273c": "2026-12-15",
   "u:https://jobs.lever.co/jobgether/450d6e4b-ad04-4f6e-ac49-ca731d882078": "2026-12-01",
@@ -1772,9 +1793,11 @@
   "u:https://jobs.lever.co/jobgether/6df7e750-c69c-49f6-a1a7-5bf497dba603": "2026-12-21",
   "u:https://jobs.lever.co/jobgether/70c5b067-d6dc-45a3-968a-e1df8de8ad66": "2026-12-16",
   "u:https://jobs.lever.co/jobgether/8e9d3870-da38-42e3-96e2-eea41e2a1b51": "2026-12-15",
+  "u:https://jobs.lever.co/jobgether/8fc6fc1c-89e3-4d5a-9581-7be0456e985c": "2026-12-23",
   "u:https://jobs.lever.co/jobgether/9447e8a4-795b-447f-b7b4-e3f318b4f5d9": "2026-11-19",
   "u:https://jobs.lever.co/jobgether/99679377-a4bf-47fb-a19d-94e53d3847b1": "2026-12-04",
   "u:https://jobs.lever.co/jobgether/a072081b-8626-401c-b21e-b092e6582ae4": "2026-11-19",
+  "u:https://jobs.lever.co/jobgether/c24b7e50-cd23-49e7-8c4d-8d8527dd1df4": "2026-12-23",
   "u:https://jobs.lever.co/jobgether/d871d7aa-4bdb-4a4d-9dc4-a7218974a5ba": "2026-12-01",
   "u:https://jobs.lever.co/jobgether/dfe3907e-f105-47fd-97df-3fa6c2d67083": "2026-12-04",
   "u:https://jobs.lever.co/jobgether/e823ce12-fe68-41d0-ad29-42db572d746e": "2026-12-16",
@@ -1814,6 +1837,7 @@
   "u:https://ngobase.org/grant/2134": "2026-11-27",
   "u:https://ngobox.org/job-detail_Digital-Learning-and-AI-in-Education-Consultant-UNICEF_109949": "2026-11-03",
   "u:https://ngojobsinafrica.com/job-category/monitoring-and-evaluation/": "2026-12-05",
+  "u:https://ngos.ke/grants-for-cbos-kenya/": "2026-12-23",
   "u:https://ngotenders.net/instructional-design-consultants/": "2026-11-03",
   "u:https://ngotenders.net/software-developer-e-learning-platform-moodle-2/": "2026-11-03",
   "u:https://onlinelibrary.wiley.com/page/journal/15360741/call-for-papers/human-centered-ai": "2026-11-03",
@@ -1931,6 +1955,7 @@
   "u:https://reliefweb.int/job/4242123/call-proposal-enterprise-innovation-challenge-conservation-livelihood-improvement-and-governance-northern-kenya": "2026-12-16",
   "u:https://reliefweb.int/job/4242412/knowledge-management-learning-and-capacity-development-specialist": "2026-12-16",
   "u:https://reliefweb.int/job/4242801/cps-professional-capacity-development-and-peacebuilding-mfx-sierra-leone": "2026-12-17",
+  "u:https://reliefweb.int/job/4243823/climate-resilience-technical-expert": "2026-12-23",
   "u:https://reliefweb.int/jobs?list=Consultancy%20-%20Monitoring%20and%20Evaluation%20Jobs&advanced-search=%28TY264%29_%28CC6868%29": "2026-12-01",
   "u:https://remotejobsopportunities.com/medair-3/": "2026-11-05",
   "u:https://research.com/advice/low-cost-online-online-learning-e-learning-doctorate-programs-with-financial-aid-scholarships-grants-employer-tuition-support": "2026-12-02",
@@ -2006,6 +2031,7 @@
   "u:https://unjobs.org/vacancies/1797397312560": "2026-12-16",
   "u:https://unjobs.org/vacancies/1797537232624": "2026-12-18",
   "u:https://unjobs.org/vacancies/1797656504175": "2026-12-19",
+  "u:https://unjobs.org/vacancies/1798002088567": "2026-12-23",
   "u:https://untalent.org/jobs/individual-consultant-digital-learning-consultant-maputo-mozambique-open-to-mozambican-nationals-only": "2026-12-09",
   "u:https://untalent.org/jobs/instructional-design-consultant": "2026-11-22",
   "u:https://unvacancies.org/jobs/consultancy-digital-learning-consultant-lacr-global-programme-division-education-center-of-excellenc-F-597140": "2026-12-02",
@@ -2069,6 +2095,7 @@
   "u:https://www.digitallearningconsultancy.com/": "2026-11-11",
   "u:https://www.dvinci.com/elearning-rfp-template": "2026-11-04",
   "u:https://www.edtech.com/jobs/instructional-design-consultant-53615": "2026-11-27",
+  "u:https://www.edtech.com/jobs/instructional-designer-on-call-future-opportunity-48211": "2026-12-23",
   "u:https://www.edtech.com/jobs/program-officer-instructional-design-5999": "2026-11-05",
   "u:https://www.edtech.com/jobs/program-officer-instructional-design-multimedia-44191": "2026-11-11",
   "u:https://www.elearningtrendz.com/blog/top-lms-platforms-for-nonprofits-ngos/": "2026-11-03",
@@ -2103,12 +2130,14 @@
   "u:https://www.ippc.int/en/calls/call-for-experts-to-develop-the-inspection-e-learning-course-2020-011/": "2026-12-19",
   "u:https://www.ispring.com/knowledge-hub/the-10-best-lmss-for-nonprofits": "2026-11-03",
   "u:https://www.ispringsolutions.com/blog/elearning-experts-to-follow": "2026-12-06",
+  "u:https://www.jsu.edu/online/faculty/sme_id.html": "2026-12-23",
   "u:https://www.k12.com/k12-community/meet-the-winners-of-the-2026-k12-innovation-challenge/": "2026-12-06",
   "u:https://www.kenet.or.ke/content/call-proposals-educational-technology-innovation-grants-20262027": "2026-11-04",
   "u:https://www.kenet.or.ke/content/kenet-strengthens-digital-learning-capacity-through-moodle-training-wrti": "2026-11-03",
   "u:https://www.kiron.digital/": "2026-11-03",
   "u:https://www.leadership.co.ke/certifications/certified-e-learning-consultant/": "2026-11-04",
   "u:https://www.learninglight.com/elearning-consultancy/": "2026-12-06",
+  "u:https://www.lftechnology.com/fellowship": "2026-12-23",
   "u:https://www.linkedin.com/jobs/instructional-design-consultant-jobs-phoenix-az": "2026-12-02",
   "u:https://www.linkedin.com/jobs/moodle-jobs": "2026-11-03",
   "u:https://www.linkedin.com/jobs/view/e-learning-consultant-at-osaic-4466585684": "2026-11-26",
@@ -2124,6 +2153,7 @@
   "u:https://www.nsf.gov/edu/updates/nsf-aacc-announce-2026-community-college-innovation": "2026-12-01",
   "u:https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program": "2026-12-06",
   "u:https://www.nten.org/learn/digital-inclusion-fellowship": "2026-12-02",
+  "u:https://www.ntu.edu.sg/nie/about-us/departments/units-under-director's-office/education-solutions-and-engagement/ai-in-education-innovation-challenge": "2026-12-23",
   "u:https://www.nucamp.co/blog/coding-bootcamp-kenya-ken-scholarships-and-funding-for-coding-bootcamps-in-kenya": "2026-12-01",
   "u:https://www.openlms.net/": "2026-11-03",
   "u:https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/": "2026-12-15",
@@ -2138,6 +2168,7 @@
   "u:https://www.opportunitiesforafricans.com/category/training-and-conferences/": "2026-12-01",
   "u:https://www.opportunitiesforafricans.com/code-for-africa-cfa-african-academy-for-open-source-investigation-aaosi-fellowships-2025-2026/": "2026-12-01",
   "u:https://www.opportunitiesforafricans.com/commonwealth-distance-learning-masters-scholarships-2026-2027/": "2026-12-01",
+  "u:https://www.opportunitiesforafricans.com/digital-opportunity-trust-mastercard-foundation-going-beyond-youth-leadership-programme-2027/": "2026-12-23",
   "u:https://www.opportunitiesforafricans.com/idice-digital-and-creative-skills-bootcamp-2027-for-young-nigerians/": "2026-12-05",
   "u:https://www.opportunitiesforafricans.com/irex-university-administration-support-program-uasp-2020-fellowships-in-research-management/": "2026-12-01",
   "u:https://www.opportunitiesforafricans.com/melton-foundation-global-citizenship-learning-fellowship/": "2026-12-01",
@@ -2146,6 +2177,7 @@
   "u:https://www.opportunitiesforafricans.com/royal-society-africa-prize-2027-for-early-career-research-scientists/": "2026-12-04",
   "u:https://www.opportunitiesforafricans.com/svri-kering-foundation-early-career-research-fellowships-2027-for-early-career-researchers/": "2026-12-04",
   "u:https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/": "2026-12-02",
+  "u:https://www.opportunitiesforafricans.com/the-2027-unesco-prize-for-global-citizenship-education/": "2026-12-23",
   "u:https://www.opportunitiesforafricans.com/the-4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize/": "2026-12-04",
   "u:https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027/": "2026-12-11",
   "u:https://www.opportunitiesforafricans.com/the-africa-centre-for-energy-policy-acep-next-generation-resource-governance-leaders-program-cohort-12/": "2026-12-22",
@@ -2179,6 +2211,7 @@
   "u:https://www.opportunitiesforafricans.com/the-nordic-africa-institute-claude-ake-visiting-chair-scholarship-2027-for-african-researchers/": "2026-12-05",
   "u:https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/": "2026-12-07",
   "u:https://www.opportunitiesforafricans.com/the-qualcomm-make-in-africa-startup-mentorship-program-2027/": "2026-12-04",
+  "u:https://www.opportunitiesforafricans.com/the-sasol-women-in-mining-incubator-programme-2027-for-south-african-entrepreneurs/": "2026-12-23",
   "u:https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/": "2026-12-05",
   "u:https://www.opportunitiesforafricans.com/the-smart-africa-markets-for-all-sama-innovation-cafe-for-young-african-innovators/": "2026-12-01",
   "u:https://www.opportunitiesforafricans.com/the-south-african-reserve-bank-sarb-masters-in-data-science-and-machine-learning-scholarship-2027/": "2026-12-01",
@@ -2194,6 +2227,7 @@
   "u:https://www.opportunitiesforafricans.com/university-of-edinburgh-mastercard-foundation-scholars-program-2023-2024-online-learning-scholarships/": "2026-12-01",
   "u:https://www.opportunitiesforafricans.com/world-bank-group-africa-education-fellowship-program-2022/": "2026-12-01",
   "u:https://www.opportunitiesforwomen.org/mastercard-foundation-edtech-fellowship-2026-equity-free-funding-for-african-edtech-startups/": "2026-11-27",
+  "u:https://www.pep-net.org/news/call-applications-africa-fellows-education-program-20262027": "2026-12-23",
   "u:https://www.profellow.com/fellowships/top-technology-policy-fellowships-in-2026-for-students-professionals-and-scholars/": "2026-12-01",
   "u:https://www.ruzuku.com/learn/articles/best-lms-for-nonprofits": "2026-11-03",
   "u:https://www.scribd.com/document/982071732/DOC-20241010-WA0010": "2026-11-03",
