@@ -11,24 +11,21 @@
   "smartrecruiters:necsws": "2026-11-30",
   "workable:moodle": "2026-12-24",
   "workday:commonpointqueens.wd12|commonpointqueens|cpq": "2026-12-20",
-  "workday:ensemblehp.wd5|ensemblehp|EnsembleHealthPartnersCareers": "2026-12-20",
-  "workday:fau.wd1|fau|FAU": "2026-12-20",
-  "workday:kcura.wd1|kcura|External_Career_Site": "2026-12-20",
-  "workday:lennar.wd1|lennar|Lennar_Jobs": "2026-12-20",
-  "workday:talenenergy.wd1|talenenergy|TalenCareers": "2026-12-20",
-  "workday:theirc.wd1|theirc|External_Careers": "2026-12-20"
+  "workday:ensemblehp.wd5|ensemblehp|EnsembleHealthPartnersCareers": "2026-12-25",
+  "workday:kcura.wd1|kcura|External_Career_Site": "2026-12-25",
+  "workday:lennar.wd1|lennar|Lennar_Jobs": "2026-12-20"
  },
  "health": {
   "APHRC": {
    "last_ok": "2026-12-24",
-   "zero_runs": 0
+   "zero_runs": 1
   },
   "AfDB Procurement": {
    "last_ok": null,
-   "zero_runs": 50
+   "zero_runs": 51
   },
   "Amref Health Africa Careers": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Board greenhouse:goodworker": {
@@ -36,23 +33,23 @@
    "zero_runs": 5
   },
   "Board greenhouse:newglobesandbox": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Board lever:corebts": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Board lever:jobgether": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Board lever:kpaonline": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Board lever:lingarogroup": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Board lever:spotify": {
@@ -60,23 +57,27 @@
    "zero_runs": 5
   },
   "Board lever:telesat": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Board recruitee:infoprolearning": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Board smartrecruiters:amrefhealthafrica4": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Board smartrecruiters:necsws": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
+  "Board workable:moodle": {
+   "last_ok": null,
+   "zero_runs": 1
+  },
   "Board workday:commonpointqueens/cpq": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Board workday:digikey/Digi-Key": {
@@ -85,11 +86,11 @@
   },
   "Board workday:ensemblehp/EnsembleHealthPartnersCareers": {
    "last_ok": null,
-   "zero_runs": 4
+   "zero_runs": 5
   },
   "Board workday:fau/FAU": {
    "last_ok": null,
-   "zero_runs": 4
+   "zero_runs": 5
   },
   "Board workday:firstam/firstamericancareers": {
    "last_ok": "2026-12-04",
@@ -97,7 +98,7 @@
   },
   "Board workday:kcura/External_Career_Site": {
    "last_ok": null,
-   "zero_runs": 4
+   "zero_runs": 5
   },
   "Board workday:kla/Search": {
    "last_ok": "2026-11-15",
@@ -105,7 +106,7 @@
   },
   "Board workday:lennar/Lennar_Jobs": {
    "last_ok": "2026-12-22",
-   "zero_runs": 2
+   "zero_runs": 3
   },
   "Board workday:osv-chegg/Internships": {
    "last_ok": null,
@@ -113,23 +114,23 @@
   },
   "Board workday:talenenergy/TalenCareers": {
    "last_ok": null,
-   "zero_runs": 4
+   "zero_runs": 5
   },
   "Board workday:theirc/External_Careers": {
    "last_ok": null,
-   "zero_runs": 4
+   "zero_runs": 5
   },
   "Board workday:wpi/WPI_External_Career_Site": {
    "last_ok": "2026-11-19",
    "zero_runs": 5
   },
   "BrighterMonday Kenya": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Corporate Staffing Kenya": {
    "last_ok": "2026-12-24",
-   "zero_runs": 0
+   "zero_runs": 1
   },
   "DOAJ \u2014 journals with no APC": {
    "last_ok": "2026-11-30",
@@ -137,27 +138,27 @@
   },
   "DevelopmentAid \u2014 Grants": {
    "last_ok": null,
-   "zero_runs": 51
+   "zero_runs": 52
   },
   "DevelopmentAid \u2014 Jobs": {
    "last_ok": null,
-   "zero_runs": 51
+   "zero_runs": 52
   },
   "DevelopmentAid \u2014 Tenders (consultancies)": {
    "last_ok": null,
-   "zero_runs": 51
+   "zero_runs": 52
   },
   "Devex Funding (grants)": {
    "last_ok": null,
-   "zero_runs": 50
+   "zero_runs": 51
   },
   "Devex Funding (innovation)": {
    "last_ok": null,
-   "zero_runs": 22
+   "zero_runs": 23
   },
   "Devex Jobs \u2014 Instructional Design": {
    "last_ok": null,
-   "zero_runs": 51
+   "zero_runs": 52
   },
   "EasyChair CFPs \u2014 e-learning": {
    "last_ok": null,
@@ -176,11 +177,11 @@
    "zero_runs": 29
   },
   "FAO Jobs": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "GIZ Jobs": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "IGI Global \u2014 calls for chapters": {
@@ -188,55 +189,55 @@
    "zero_runs": 0
   },
   "ILO Jobs": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "IRC Careers": {
    "last_ok": null,
-   "zero_runs": 50
+   "zero_runs": 51
   },
   "Idealist \u2014 Instructional Design (remote)": {
    "last_ok": "2026-12-19",
-   "zero_runs": 5
+   "zero_runs": 6
   },
   "Impactpool": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "KENET": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Kenya Public Tenders (PPIP)": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "LinkedIn job alerts (email)": {
    "last_ok": "2026-11-13",
-   "zero_runs": 39
+   "zero_runs": 40
   },
   "Medair Tenders": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Mercy Corps Careers": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "NGO Tenders \u2014 ID consultants": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Open web search": {
    "last_ok": "2026-12-24",
-   "zero_runs": 0
+   "zero_runs": 1
   },
   "Opportunities for Africans (grants)": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Opportunity Desk (grants, fellowships)": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "Penn CFP list \u2014 education": {
@@ -245,66 +246,66 @@
   },
   "ReliefWeb Jobs (global)": {
    "last_ok": null,
-   "zero_runs": 51
+   "zero_runs": 52
   },
   "ReliefWeb site search (calls for experts)": {
    "last_ok": "2026-12-24",
-   "zero_runs": 0
+   "zero_runs": 1
   },
   "ReliefWeb site search (jobs)": {
    "last_ok": "2026-12-24",
-   "zero_runs": 0
+   "zero_runs": 1
   },
   "ReliefWeb site search (training/other)": {
    "last_ok": "2026-12-24",
-   "zero_runs": 0
+   "zero_runs": 1
   },
   "Save the Children Jobs": {
    "last_ok": null,
-   "zero_runs": 50
+   "zero_runs": 51
   },
   "UN Careers": {
    "last_ok": null,
-   "zero_runs": 50
+   "zero_runs": 51
   },
   "UNDP Jobs": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "UNESCO Careers": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "UNGM Notices": {
    "last_ok": null,
-   "zero_runs": 51
+   "zero_runs": 52
   },
   "UNICEF Jobs": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "UNICEF Supply & Procurement Notices": {
    "last_ok": null,
-   "zero_runs": 50
+   "zero_runs": 51
   },
   "UNITAR Vacancies": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "UNjobs \u2014 E-learning": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "UNjobs \u2014 Instructional Design": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "UNjobs \u2014 Learning Management Systems": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "WHO Careers": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "WikiCFP \u2014 calls for papers": {
@@ -316,12 +317,12 @@
    "zero_runs": 0
   },
   "World Bank Procurement (open consulting notices)": {
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "zero_runs": 0
   },
   "fundsforNGOs (grants)": {
    "last_ok": null,
-   "zero_runs": 51
+   "zero_runs": 52
   }
  },
  "seen": {
@@ -382,6 +383,7 @@
   "t:eithealth.eu|call for experts eit health": "2026-12-02",
   "t:elearningconsultantservices.com|e learning consultant services instructional": "2026-12-06",
   "t:enrichment.k12.com|innovation challenge k12 enrichment": "2026-12-01",
+  "t:ensemblehp.wd5.myworkdayjobs.com|instructional designer": "2026-12-25",
   "t:essa-africa.org|grants of up to 160": "2026-12-18",
   "t:estm.fa.em2.oraclecloud.com|job title monitoring and evaluation": "2026-12-02",
   "t:euspa.europa.eu|call for experts eu agency": "2026-12-04",
@@ -615,12 +617,14 @@
   "t:opportunitydesk.org|create regional journalist resilience training": "2026-12-12",
   "t:opportunitydesk.org|digital opportunity trust dot rwanda": "2026-12-16",
   "t:opportunitydesk.org|dot climate innovation bootcamp 2026": "2026-12-01",
+  "t:opportunitydesk.org|elevate africa fellowship 2027 for": "2026-12-25",
   "t:opportunitydesk.org|engyro research proposal competition 2027": "2026-12-01",
   "t:opportunitydesk.org|fate foundation youth entrepreneurship incubation": "2026-12-01",
   "t:opportunitydesk.org|fcdo senior research fellowships 2027": "2026-12-12",
   "t:opportunitydesk.org|funza lushaka bursary scheme 2027": "2026-12-01",
   "t:opportunitydesk.org|ghent university special research fund": "2026-12-04",
   "t:opportunitydesk.org|google play x unity game": "2026-12-07",
+  "t:opportunitydesk.org|hospital partnerships alliance global innovation": "2026-12-25",
   "t:opportunitydesk.org|hot job africa disrupt csw71": "2026-12-04",
   "t:opportunitydesk.org|icarda monitoring evaluation and learning": "2026-12-01",
   "t:opportunitydesk.org|indigenous youth biodiversity workshop 2027": "2026-12-16",
@@ -637,6 +641,7 @@
   "t:opportunitydesk.org|little big fellowship 2027 for": "2026-12-16",
   "t:opportunitydesk.org|lse kuwait programme policy research": "2026-12-08",
   "t:opportunitydesk.org|parliament youth ambassador program 2027": "2026-12-04",
+  "t:opportunitydesk.org|physical ai fellowship 2027 for": "2026-12-25",
   "t:opportunitydesk.org|qualcomm make in africa startup": "2026-12-04",
   "t:opportunitydesk.org|rick hansen foundation youth leadership": "2026-12-04",
   "t:opportunitydesk.org|royal society africa prize 2027": "2026-12-04",
@@ -696,7 +701,6 @@
   "t:theexpertroster.com|the expert roster ai consultants": "2026-12-09",
   "t:tituslearning.com|moodle services certified moodle partner": "2026-12-02",
   "t:toppersexam.com|faspe design and technology leaders": "2026-12-19",
-  "t:uk.linkedin.com|instructional design l d consultant": "2026-11-09",
   "t:umass.edu|2026 2027 fellowship articles instructional": "2026-12-06",
   "t:umass.edu|instructional innovation fellowship iif instructional": "2026-12-06",
   "t:unesco.org|call for experts expert committee": "2026-12-02",
@@ -738,9 +742,7 @@
   "t:wikicfp.com|acm cf 2027 24th acm": "2026-11-25",
   "t:wikicfp.com|acm dmip 2026 acm 2026": "2026-11-11",
   "t:wikicfp.com|acm eset 2026 acm 2026": "2026-11-11",
-  "t:wikicfp.com|acm icbct 2027": "2026-11-09",
   "t:wikicfp.com|acm icbde 2026": "2026-11-11",
-  "t:wikicfp.com|acm iciit 2027": "2026-11-09",
   "t:wikicfp.com|acm icit 2026 acm 2026": "2026-11-11",
   "t:wikicfp.com|acm icseb 2026": "2026-11-11",
   "t:wikicfp.com|acm mlci 2027 acm 2027": "2026-11-20",
@@ -751,7 +753,6 @@
   "t:wikicfp.com|adip 2026 spie 2026 8th": "2026-11-11",
   "t:wikicfp.com|aed 2026 10th international symposium": "2026-11-25",
   "t:wikicfp.com|aeet 2027 ieee 2027 3rd": "2026-11-12",
-  "t:wikicfp.com|aeit 2027 springer 2027 8th": "2026-11-09",
   "t:wikicfp.com|ai 2027 the human condition": "2026-11-10",
   "t:wikicfp.com|ai fa 2026 sigkdd 2026": "2026-11-19",
   "t:wikicfp.com|ai hcd 2027 2nd symposium": "2026-11-10",
@@ -766,7 +767,6 @@
   "t:wikicfp.com|aidds 2026 12th international conference": "2026-11-10",
   "t:wikicfp.com|aidmm 2027 2027 2nd international": "2026-11-18",
   "t:wikicfp.com|aiee 2026 2026 2nd international": "2026-11-24",
-  "t:wikicfp.com|aies 2026 springer 2026 international": "2026-11-09",
   "t:wikicfp.com|aiesc 2027 the international conference": "2026-11-20",
   "t:wikicfp.com|aigc 2026 the 4th international": "2026-11-28",
   "t:wikicfp.com|aigt ei 2027 2027 international": "2026-11-24",
@@ -775,7 +775,6 @@
   "t:wikicfp.com|aihma 2027 the third international": "2026-11-24",
   "t:wikicfp.com|ailt 2027 2027 international conference": "2026-11-23",
   "t:wikicfp.com|aimds 2026 3rd international conference": "2026-11-10",
-  "t:wikicfp.com|aime 2027 25th international conference": "2026-11-09",
   "t:wikicfp.com|aime dc 2027 call for": "2026-11-26",
   "t:wikicfp.com|aimedia 2027 the third international": "2026-11-17",
   "t:wikicfp.com|aimlnet 2026 6th international conference": "2026-11-10",
@@ -788,10 +787,7 @@
   "t:wikicfp.com|aisra 2026 2026 international conference": "2026-11-10",
   "t:wikicfp.com|aisys 2027 the fourth international": "2026-11-10",
   "t:wikicfp.com|aitc ei 2027 2027 9th": "2026-11-24",
-  "t:wikicfp.com|alea revue 2026": "2026-11-09",
-  "t:wikicfp.com|apct ei 2027 2027 6th": "2026-11-09",
   "t:wikicfp.com|apdsp ei 2027": "2026-11-25",
-  "t:wikicfp.com|apiet 2027 ieee 2027 2nd": "2026-11-09",
   "t:wikicfp.com|apit 2027 acm 2027 9th": "2026-11-11",
   "t:wikicfp.com|arin 2027 13th international conference": "2026-11-10",
   "t:wikicfp.com|asonam 2026 the 18th international": "2026-11-19",
@@ -811,7 +807,6 @@
   "t:wikicfp.com|ccitt 2027 6th international conference": "2026-11-12",
   "t:wikicfp.com|ccseai 2026 3rd international conference": "2026-11-10",
   "t:wikicfp.com|ccss 2026 2026 international conference": "2026-11-25",
-  "t:wikicfp.com|cepgt 2026 2026 11th international": "2026-11-09",
   "t:wikicfp.com|chil 2027 ahli conference on": "2026-11-22",
   "t:wikicfp.com|cic 2027 workshop on computational": "2026-11-25",
   "t:wikicfp.com|complex networks 2026": "2026-11-22",
@@ -819,16 +814,11 @@
   "t:wikicfp.com|crc 2027 2027 12th international": "2026-11-27",
   "t:wikicfp.com|csea 2026 12th international conference": "2026-11-10",
   "t:wikicfp.com|csedu 2027 19th international conference": "2026-11-25",
-  "t:wikicfp.com|cseitt 2026 4th international conference": "2026-11-09",
   "t:wikicfp.com|csita 2027 13th international conference": "2026-11-10",
   "t:wikicfp.com|csml 2027 5th international conference": "2026-11-10",
-  "t:wikicfp.com|csp 2027 ieee 2027 11th": "2026-11-09",
-  "t:wikicfp.com|cste 2027 2027 9th international": "2026-11-09",
-  "t:wikicfp.com|cste ei 2027 2027 9th": "2026-11-09",
   "t:wikicfp.com|csty 2026 12th international conference": "2026-11-10",
   "t:wikicfp.com|ctml 2027 2027 international conference": "2026-11-27",
   "t:wikicfp.com|ctml ei 2027 2027 international": "2026-11-27",
-  "t:wikicfp.com|cudes 2026 16th international congress": "2026-11-09",
   "t:wikicfp.com|cvci 2027 spie 2027 8th": "2026-11-11",
   "t:wikicfp.com|cvpr 2027 the ieee cvf": "2026-11-25",
   "t:wikicfp.com|cyber ai 2027 the 3nd": "2026-11-24",
@@ -853,7 +843,6 @@
   "t:wikicfp.com|edutec 2027 6th international conference": "2026-11-12",
   "t:wikicfp.com|eeet 2026 springer 2026 9th": "2026-11-11",
   "t:wikicfp.com|eei 2026 9th international conference": "2026-11-10",
-  "t:wikicfp.com|eeit 2027 ieee 2027 the": "2026-11-09",
   "t:wikicfp.com|ei scopus cdivp 2027": "2026-11-24",
   "t:wikicfp.com|ei scopus cmlds 2027": "2026-11-24",
   "t:wikicfp.com|ei scopus dmnlp 2027": "2026-11-24",
@@ -870,7 +859,6 @@
   "t:wikicfp.com|explainability 2027": "2026-11-24",
   "t:wikicfp.com|fcce ei 2027 2027 6th": "2026-11-27",
   "t:wikicfp.com|fcst 2027 15th international conference": "2026-11-18",
-  "t:wikicfp.com|fl fm thewebconf 2027": "2026-11-09",
   "t:wikicfp.com|flairs ai healthcare 2027": "2026-11-16",
   "t:wikicfp.com|flairs st xai 2027": "2026-11-16",
   "t:wikicfp.com|fldi 2027 the 2nd international": "2026-11-25",
@@ -889,16 +877,11 @@
   "t:wikicfp.com|icacs 2026 acm 2026 the": "2026-11-11",
   "t:wikicfp.com|icact 2027 the 29th international": "2026-11-24",
   "t:wikicfp.com|icaid 2027 ieee 2027 the": "2026-11-23",
-  "t:wikicfp.com|icaie 2026 2026 5th international": "2026-11-09",
-  "t:wikicfp.com|icaita 2026 2026 international conference": "2026-11-09",
   "t:wikicfp.com|icaite 2026 ieee 2026 3rd": "2026-11-11",
-  "t:wikicfp.com|icbaie 2026 ieee 2026 7th": "2026-11-09",
   "t:wikicfp.com|icbcb 2027 ieee 2027 15th": "2026-11-23",
-  "t:wikicfp.com|icbct 2027 acm 2027 7th": "2026-11-09",
   "t:wikicfp.com|icbde 2026 acm 2026 the": "2026-11-11",
   "t:wikicfp.com|icbdt 2027 2027 9th international": "2026-11-12",
   "t:wikicfp.com|icbdt ei 2027": "2026-11-12",
-  "t:wikicfp.com|icbmt 2027 2027 9th international": "2026-11-09",
   "t:wikicfp.com|iccae 2027 2027 the 19th": "2026-11-27",
   "t:wikicfp.com|iccai 2027 2027 13th international": "2026-11-12",
   "t:wikicfp.com|iccai ei 2027": "2026-11-12",
@@ -907,18 +890,11 @@
   "t:wikicfp.com|iccbdc ei 2027": "2026-11-12",
   "t:wikicfp.com|icccbda 2027 ieee 2027 the": "2026-11-18",
   "t:wikicfp.com|iccdc 2026 2026 2nd international": "2026-11-10",
-  "t:wikicfp.com|iccde 2027 2027 13th international": "2026-11-09",
-  "t:wikicfp.com|iccde ei 2027": "2026-11-09",
-  "t:wikicfp.com|iccfn 2026 international conference on": "2026-11-09",
   "t:wikicfp.com|iccgi 2027 the twenty second": "2026-11-17",
-  "t:wikicfp.com|iccgv 2027 spie 2027 the": "2026-11-09",
   "t:wikicfp.com|iccia 2027 ieee 2027 the": "2026-11-12",
   "t:wikicfp.com|iccit 2026 ieee 2026 the": "2026-11-11",
-  "t:wikicfp.com|iccmb 2027 2027 the 10th": "2026-11-09",
-  "t:wikicfp.com|iccmb ei 2027": "2026-11-09",
   "t:wikicfp.com|iccms 2027 ieee 2027 the": "2026-11-24",
   "t:wikicfp.com|iccns 2026 2026 the 16th": "2026-11-11",
-  "t:wikicfp.com|iccrd 2027 acm 2027 19th": "2026-11-09",
   "t:wikicfp.com|icctech ei 2027": "2026-11-24",
   "t:wikicfp.com|iccvda 2026 2026 2nd international": "2026-11-23",
   "t:wikicfp.com|icdel 2027 2027 the 12th": "2026-11-27",
@@ -931,7 +907,6 @@
   "t:wikicfp.com|iceba ei 2026": "2026-11-11",
   "t:wikicfp.com|icebm 2026 2026 17th international": "2026-11-11",
   "t:wikicfp.com|iceei 2026 2026 8th international": "2026-11-25",
-  "t:wikicfp.com|iceit 2027 ieee 2027 the": "2026-11-09",
   "t:wikicfp.com|icerp 2026 2026 the 9th": "2026-11-11",
   "t:wikicfp.com|icet 2027 ieee 2027 the": "2026-11-25",
   "t:wikicfp.com|icetms 2026 2026 10th international": "2026-11-12",
@@ -940,14 +915,11 @@
   "t:wikicfp.com|iciai 2027 2027 the 11th": "2026-11-24",
   "t:wikicfp.com|icibe 2027 acm 2027 the": "2026-11-11",
   "t:wikicfp.com|icicn 2027 ieee 2027 15th": "2026-11-20",
-  "t:wikicfp.com|icict 2027 2027 the 10th": "2026-11-09",
-  "t:wikicfp.com|icict ei 2027": "2026-11-09",
   "t:wikicfp.com|icieai 2026 2026 4th international": "2026-11-16",
   "t:wikicfp.com|iciei 2027 2027 11th international": "2026-11-20",
   "t:wikicfp.com|iciei ei 2027": "2026-11-20",
   "t:wikicfp.com|iciet 2027 ieee 2027 15th": "2026-11-11",
   "t:wikicfp.com|icigp 2027 ieee 2027 10th": "2026-11-11",
-  "t:wikicfp.com|iciit esci 2027": "2026-11-09",
   "t:wikicfp.com|icint ei 2027": "2026-11-16",
   "t:wikicfp.com|icipmc ei 2027": "2026-11-27",
   "t:wikicfp.com|icispc 2027 2027 11th international": "2026-11-10",
@@ -961,23 +933,15 @@
   "t:wikicfp.com|icmlc 2027 2027 19th international": "2026-11-27",
   "t:wikicfp.com|icmlc ei 2027": "2026-11-27",
   "t:wikicfp.com|icmlm 2027 2027 international conference": "2026-11-24",
-  "t:wikicfp.com|icmlsc 2027 springer 2027 the": "2026-11-09",
   "t:wikicfp.com|icmlt ei 2027": "2026-11-24",
   "t:wikicfp.com|icmss 2027 ieee 2027 the": "2026-11-11",
-  "t:wikicfp.com|icncc 2026 ieee 2026 the": "2026-11-09",
-  "t:wikicfp.com|icopec 2027 16 international conference": "2026-11-09",
   "t:wikicfp.com|icosse ei 2027": "2026-11-23",
   "t:wikicfp.com|icrca 2027 2027 11th international": "2026-11-11",
-  "t:wikicfp.com|icric 2027 2027 international conference": "2026-11-09",
-  "t:wikicfp.com|icric ei 2027": "2026-11-09",
-  "t:wikicfp.com|icrmv ei 2027": "2026-11-09",
   "t:wikicfp.com|icsai 2026 2026 international conference": "2026-11-24",
   "t:wikicfp.com|icsbt 2027 24th international conference": "2026-11-13",
   "t:wikicfp.com|icsca 2027 acm 2027 16th": "2026-11-30",
-  "t:wikicfp.com|icscm 2027 2027 the 8th": "2026-11-09",
   "t:wikicfp.com|icseb 2026 acm 2026 10th": "2026-11-11",
   "t:wikicfp.com|icsie ei 2027": "2026-11-11",
-  "t:wikicfp.com|icsim 2027 iet 2027 the": "2026-11-09",
   "t:wikicfp.com|icslt 2027 springer 2027 13th": "2026-11-19",
   "t:wikicfp.com|icsoft 2027 22nd international conference": "2026-11-13",
   "t:wikicfp.com|icste 2026 2026 16th international": "2026-11-11",
@@ -985,14 +949,12 @@
   "t:wikicfp.com|ictc sci 2027": "2026-11-26",
   "t:wikicfp.com|icvip 2026 2026 the 10th": "2026-11-11",
   "t:wikicfp.com|icvip ei 2026": "2026-11-11",
-  "t:wikicfp.com|ida 2027 intelligent data analysis": "2026-11-09",
   "t:wikicfp.com|ideas 2027 national conference oran": "2026-11-28",
   "t:wikicfp.com|idsta 2026 2026 seventh international": "2026-11-30",
   "t:wikicfp.com|ieca 2027 2027 4th international": "2026-11-30",
   "t:wikicfp.com|ieee aeet 2027": "2026-11-12",
   "t:wikicfp.com|ieee afmaml 2027": "2026-11-10",
   "t:wikicfp.com|ieee aipe 2027": "2026-11-11",
-  "t:wikicfp.com|ieee apiet 2027": "2026-11-09",
   "t:wikicfp.com|ieee bdai 2027": "2026-11-12",
   "t:wikicfp.com|ieee bdee 2027": "2026-11-24",
   "t:wikicfp.com|ieee big data cross ai": "2026-11-24",
@@ -1001,24 +963,20 @@
   "t:wikicfp.com|ieee dsis 2026": "2026-11-10",
   "t:wikicfp.com|ieee dsit 2026": "2026-11-20",
   "t:wikicfp.com|ieee eait 2027": "2026-11-20",
-  "t:wikicfp.com|ieee eeit 2027": "2026-11-09",
   "t:wikicfp.com|ieee icaite 2026": "2026-11-11",
   "t:wikicfp.com|ieee icbcb 2027": "2026-11-23",
   "t:wikicfp.com|ieee icccbda 2027": "2026-11-18",
   "t:wikicfp.com|ieee iccit 2026": "2026-11-11",
   "t:wikicfp.com|ieee iccr 2026": "2026-11-11",
   "t:wikicfp.com|ieee icdma 2027": "2026-11-20",
-  "t:wikicfp.com|ieee iceit 2027": "2026-11-09",
   "t:wikicfp.com|ieee icet 2027": "2026-11-25",
   "t:wikicfp.com|ieee icetc 2026": "2026-11-11",
   "t:wikicfp.com|ieee icicn 2027": "2026-11-20",
   "t:wikicfp.com|ieee iciet 2027": "2026-11-11",
   "t:wikicfp.com|ieee icivc 2027": "2026-11-27",
-  "t:wikicfp.com|ieee iscbi 2027": "2026-11-09",
   "t:wikicfp.com|ieee isse 2026": "2026-11-24",
   "t:wikicfp.com|ieee llm finance 2026": "2026-11-24",
   "t:wikicfp.com|ieee mdm 2027 cfp ieee": "2026-11-10",
-  "t:wikicfp.com|ieee mlcc 2027": "2026-11-09",
   "t:wikicfp.com|ieee mlhmi 2027": "2026-11-26",
   "t:wikicfp.com|ieee mlnlp 2026": "2026-11-20",
   "t:wikicfp.com|ieee wowmom 2027": "2026-11-19",
@@ -1036,7 +994,6 @@
   "t:wikicfp.com|ijgtt 2026 international journal of": "2026-11-10",
   "t:wikicfp.com|ijist 2026 international journal of": "2026-11-10",
   "t:wikicfp.com|ijitcs 2026 international journal of": "2026-11-10",
-  "t:wikicfp.com|ijite 2026 international journal on": "2026-11-09",
   "t:wikicfp.com|ijma 2026 international journal of": "2026-11-16",
   "t:wikicfp.com|ijmit 2026 international journal of": "2026-11-10",
   "t:wikicfp.com|ijmpict 2026 international journal of": "2026-11-10",
@@ -1055,7 +1012,6 @@
   "t:wikicfp.com|ipmi 2027 information processing in": "2026-11-24",
   "t:wikicfp.com|isai ei 2027 2027 the": "2026-11-24",
   "t:wikicfp.com|iscait 2027 2027 6th international": "2026-11-27",
-  "t:wikicfp.com|iscbi 2027 ieee 2027 9th": "2026-11-09",
   "t:wikicfp.com|iscso 2026 optimization competition": "2026-11-25",
   "t:wikicfp.com|isddc 2026 international conference on": "2026-11-22",
   "t:wikicfp.com|isf 2027 47th international symposium": "2026-11-24",
@@ -1065,15 +1021,11 @@
   "t:wikicfp.com|itcon 2026 12th international conference": "2026-11-10",
   "t:wikicfp.com|itcss 2027 13th international conference": "2026-11-17",
   "t:wikicfp.com|ite 2026 7th international conference": "2026-11-10",
-  "t:wikicfp.com|its 2027 23rd international conference": "2026-11-09",
-  "t:wikicfp.com|jonn 2026 inaugural issue of": "2026-11-09",
   "t:wikicfp.com|kdd 2026 32nd acm sigkdd": "2026-11-19",
   "t:wikicfp.com|kdd mlf 2026 kdd mlf": "2026-11-19",
   "t:wikicfp.com|kpt 2027 komplastech neuromet joint": "2026-11-25",
   "t:wikicfp.com|kst 2027 2027 19th international": "2026-11-20",
   "t:wikicfp.com|lak 2027 lak 2026 16th": "2026-11-16",
-  "t:wikicfp.com|lcsai 2026 lyra computer science": "2026-11-09",
-  "t:wikicfp.com|loreslm 2027 the third workshop": "2026-11-09",
   "t:wikicfp.com|love 2027 love actually eros": "2026-11-20",
   "t:wikicfp.com|loyalagents aaai 2027": "2026-11-20",
   "t:wikicfp.com|ltedi 2027 seventh workshop on": "2026-11-10",
@@ -1086,7 +1038,6 @@
   "t:wikicfp.com|mipro 2027 2027 50th jubilee": "2026-11-10",
   "t:wikicfp.com|mlaij 2026 machine learning and": "2026-11-10",
   "t:wikicfp.com|mlann 2027 2027 5th asia": "2026-11-10",
-  "t:wikicfp.com|mlcc 2027 ieee 2027 international": "2026-11-09",
   "t:wikicfp.com|mlci 2027 acm 2027 the": "2026-11-20",
   "t:wikicfp.com|mlcipr 2026 2026 3rd international": "2026-11-16",
   "t:wikicfp.com|mlcl 2027 8th international conference": "2026-11-12",
@@ -1126,19 +1077,15 @@
   "t:wikicfp.com|spie csitc 2027": "2026-11-24",
   "t:wikicfp.com|spie eect 2027": "2026-11-24",
   "t:wikicfp.com|spie icdip 2027": "2026-11-11",
-  "t:wikicfp.com|spie icmip 2027": "2026-11-09",
   "t:wikicfp.com|spie ipmv 2027": "2026-11-23",
   "t:wikicfp.com|spie ivsp 2027": "2026-11-23",
   "t:wikicfp.com|spiscs 2027 2027 6th international": "2026-11-10",
   "t:wikicfp.com|spml 2027 2027 10th international": "2026-11-20",
   "t:wikicfp.com|spml ei 2027 2027 10th": "2026-11-20",
   "t:wikicfp.com|spra 2027 spie 2027 7th": "2026-11-11",
-  "t:wikicfp.com|springer aeit 2027": "2026-11-09",
-  "t:wikicfp.com|springer aies 2026": "2026-11-09",
   "t:wikicfp.com|springer eeet 2026": "2026-11-11",
   "t:wikicfp.com|springer icest 2026": "2026-11-11",
   "t:wikicfp.com|springer icgda 2027": "2026-11-23",
-  "t:wikicfp.com|springer icim 2027": "2026-11-09",
   "t:wikicfp.com|springer icslt 2027": "2026-11-19",
   "t:wikicfp.com|springer ielr 2027": "2026-11-11",
   "t:wikicfp.com|springer nlpir 2026": "2026-11-11",
@@ -1163,7 +1110,6 @@
   "t:wikicfp.com|wireless analytics 2027": "2026-11-24",
   "t:wikicfp.com|wocmat 2026 2026 wocmat wordshop": "2026-11-10",
   "t:wikicfp.com|wwc 2027 women who create": "2026-11-18",
-  "t:wikicfp.com|xai 2027 the 5th world": "2026-11-09",
   "t:wikicfp.com|xorc 2026 xsci open review": "2026-11-24",
   "t:wikicfp.com|xr salento 2027": "2026-11-28",
   "u:http://www.wikicfp.com/cfp/call?conference=distance learning": "2026-11-03",
@@ -1727,6 +1673,7 @@
   "u:https://elearningconsultantservices.com/": "2026-12-06",
   "u:https://elevatehub.ke/2026/02/04/unitar-instructional-designer-job/": "2026-11-03",
   "u:https://enrichment.k12.com/innovation-challenge/": "2026-12-01",
+  "u:https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Instructional-Designer_R055748-1": "2026-12-25",
   "u:https://essa-africa.org/node/2077": "2026-12-18",
   "u:https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38371": "2026-12-02",
   "u:https://extranet.who.int/prequal/news/call-experts-roster-consultant-who-medical-device-prequalification": "2026-12-09",
@@ -1911,6 +1858,9 @@
   "u:https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027/": "2026-12-18",
   "u:https://opportunitydesk.org/2026/12/24/unesco-prize-for-global-citizenship-education-2027/": "2026-12-24",
   "u:https://opportunitydesk.org/2026/12/24/youth-ambassadors-usa-program-2027/": "2026-12-24",
+  "u:https://opportunitydesk.org/2026/12/25/elevate-africa-fellowship-2027/": "2026-12-25",
+  "u:https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/": "2026-12-25",
+  "u:https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/": "2026-12-25",
   "u:https://opportunitydesk.org/category/fellowships-and-scholarships/study-abroad/study-in-africa/": "2026-12-01",
   "u:https://opportunitydesk.org/category/search-by-region/africa/": "2026-12-01",
   "u:https://opportunitydesk.org/category/training-and-conference/training/": "2026-12-01",
